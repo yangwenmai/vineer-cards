@@ -1,9 +1,9 @@
-/* 首页和单套页面都由 data.json 驱动。新增一套：放入 images/<slug>/，再在 data.json 加一条。 */
+/* 首页和单套页面由 data.json 驱动。中文图在 images/，英文原卡在 images-en/。 */
 "use strict";
 
 const WEEK = 7 * 24 * 60 * 60 * 1000;
 const CATEGORY_ORDER = ["后端与系统设计", "网络与基础设施", "AI 工程", "其他"];
-const HOME_TITLE = "Vineer 图解中文";
+const ALL = "全部";
 
 const homeEl = document.getElementById("home");
 const setEl = document.getElementById("set");
@@ -26,7 +26,9 @@ const lbClose = document.getElementById("lb-close");
 
 const state = {
   items: [],
-  cat: "全部",
+  categories: {},
+  lang: "zh",
+  cat: ALL,
   q: "",
   homeScroll: 0,
   booted: false,
@@ -38,6 +40,46 @@ const state = {
   tx: 0,
   ty: 0
 };
+
+function t(key) {
+  const en = state.lang === "en";
+  const text = {
+    brand: en ? "Vineer Cards" : "Vineer 图卡",
+    sets: en ? "sets" : "套",
+    pages: en ? "pages" : "页",
+    updated: en ? "Updated" : "最近更新",
+    all: en ? "All" : "全部",
+    search: en ? "Search titles, summaries, topics" : "搜索标题、简介或主题",
+    empty: en ? "No matching cards" : "没有匹配的图卡",
+    missing: en ? "No such set" : "没有这一套",
+    back: en ? "All cards" : "全部图卡",
+    new: en ? "New" : "新",
+    newTitle: en ? "Last 7 days" : "近 7 天",
+    original: en ? "Original" : "原帖",
+    mai: en ? "Mai's post" : "Mai 的帖子",
+    dateTitle: en ? "Original date" : "原帖日期",
+    copy: en ? "Copy link" : "复制链接",
+    copied: en ? "Copied" : "已复制",
+    copyFail: en ? "Copy from the address bar" : "请从地址栏复制",
+    toc: en ? "Pages" : "页主题",
+    zoomIn: en ? "Zoom in" : "放大",
+    zoomOut: en ? "Zoom out" : "缩小",
+    close: en ? "Close" : "关闭",
+    prev: en ? "Previous page" : "上一页",
+    next: en ? "Next page" : "下一页",
+    lightbox: en ? "Page image" : "分页大图",
+    themeToDark: en ? "Switch to dark" : "切换到深色",
+    themeToLight: en ? "Switch to light" : "切换到浅色",
+    themeDark: en ? "Dark" : "深色",
+    themeLight: en ? "Light" : "浅色",
+    enlarge: en ? "Enlarge" : "放大查看",
+    loadError: en ? "Could not load data.json." : "没有载入 data.json。",
+    skip: en ? "Skip to content" : "跳到内容",
+    filters: en ? "Categories" : "分类",
+    langGroup: en ? "Language" : "语言"
+  };
+  return text[key] || "";
+}
 
 let onPageScroll = null;
 let composing = false;
@@ -98,8 +140,48 @@ function categoryOf(item) {
   return textOf(item.category);
 }
 
+function categoryLabel(cat) {
+  if (cat === ALL) return t("all");
+  if (!cat) return "";
+  if (state.lang !== "en") return cat;
+  if (state.categories && textOf(state.categories[cat])) return state.categories[cat];
+  const item = state.items.find((entry) => categoryOf(entry) === cat);
+  return textOf(item && item.category_en) || cat;
+}
+
 function seriesName(item) {
   return textOf(item.series);
+}
+
+function seriesLabel(item) {
+  if (state.lang === "en" && textOf(item.series_en)) return textOf(item.series_en);
+  return seriesName(item);
+}
+
+function primaryTitle(item) {
+  const zh = textOf(item.title_zh);
+  const en = textOf(item.title_en);
+  if (state.lang === "en") return en || zh || item.slug;
+  return zh || en || item.slug;
+}
+
+function secondaryTitle(item) {
+  const primary = primaryTitle(item);
+  const other = state.lang === "en" ? textOf(item.title_zh) : textOf(item.title_en);
+  if (!other || other === primary) return "";
+  return other;
+}
+
+function summaryText(item) {
+  const zh = textOf(item.summary_zh);
+  const en = textOf(item.summary_en);
+  if (state.lang === "en") return en || zh;
+  return zh || en;
+}
+
+function imageSet(item) {
+  if (state.lang === "en" && item.images_en) return item.images_en;
+  return item.images || {};
 }
 
 function pageCount(item) {
@@ -108,26 +190,34 @@ function pageCount(item) {
 }
 
 function pagesOf(item) {
-  const list = item.images && Array.isArray(item.images.pages) ? item.images.pages : [];
+  const images = imageSet(item);
+  const list = images && Array.isArray(images.pages) ? images.pages : [];
   return list.map(safeAsset).filter(Boolean);
 }
 
 function coverOf(item) {
-  return item.images ? safeAsset(item.images.cover) : "";
+  const images = imageSet(item);
+  return images ? safeAsset(images.cover) : "";
+}
+
+function topicList(item) {
+  if (state.lang === "en" && Array.isArray(item.topics_en) && item.topics_en.length) return item.topics_en;
+  return Array.isArray(item.topics) ? item.topics : [];
 }
 
 function topicAt(item, index) {
-  if (!Array.isArray(item.topics)) return "";
-  return textOf(item.topics[index]);
+  return textOf(topicList(item)[index]);
 }
 
 function topicsOf(item) {
-  if (!Array.isArray(item.topics)) return [];
-  return item.topics.map(textOf).filter(Boolean);
+  return topicList(item).map(textOf).filter(Boolean);
 }
 
 function haystack(item) {
-  return [item.title_zh, item.title_en, item.summary_zh, ...topicsOf(item)]
+  const topics = state.lang === "en" && Array.isArray(item.topics_en) ? item.topics_en : (item.topics || []);
+  const summary = state.lang === "en" ? item.summary_en : item.summary_zh;
+  const titles = [item.title_zh, item.title_en];
+  return [...titles, summary, ...topics]
     .map(textOf)
     .filter(Boolean)
     .join("\n")
@@ -136,8 +226,27 @@ function haystack(item) {
 
 function altText(item, index) {
   const topic = topicAt(item, index);
-  const title = textOf(item.title_zh) || item.slug;
+  const title = primaryTitle(item);
+  if (state.lang === "en") return topic ? `${title}: ${topic}` : `${title}, page ${index + 1}`;
   return topic ? `${title}：${topic}` : `${title} 第 ${index + 1} 页`;
+}
+
+function pageCountLabel(n) {
+  if (state.lang === "en") return n === 1 ? "1 page" : `${n} pages`;
+  return `${n} 页`;
+}
+
+function partLabel(n) {
+  return state.lang === "en" ? `Part ${n}` : `第 ${n} 部分`;
+}
+
+function replyLabel(index, total) {
+  if (state.lang === "en") return total > 1 ? `Reply ${index}` : "Reply";
+  return total > 1 ? `回复 ${index}` : "回复";
+}
+
+function countSets(n) {
+  return state.lang === "en" ? `${n} ${n === 1 ? "set" : "sets"}` : `${n} 套`;
 }
 
 function pageDomId(slug, n) {
@@ -152,9 +261,22 @@ function parseRoute() {
     raw = "";
   }
   const parts = raw.split("/").filter(Boolean);
+  let lang = "";
+  if (parts[0] === "zh" || parts[0] === "en") lang = parts.shift();
   const slug = parts[0] || "";
   const page = parts[1] && /^[1-9]\d*$/.test(parts[1]) ? Number(parts[1]) : 0;
-  return { slug, page };
+  return { lang, slug, page };
+}
+
+function canonicalHash(route, lang) {
+  const parts = [lang];
+  if (route && route.slug) parts.push(route.slug);
+  if (route && route.page) parts.push(String(route.page));
+  return "#/" + parts.map((part) => encodeURIComponent(part)).join("/");
+}
+
+function homeTitle() {
+  return t("brand");
 }
 
 function extLink(href, text) {
@@ -171,11 +293,11 @@ function linkRow(item) {
   row.className = "links";
   const original = safeUrl(item.original_url);
   const mai = safeUrl(item.mai_url);
-  if (original) row.append(extLink(original, "原帖"));
-  if (mai) row.append(extLink(mai, "Mai 的帖子"));
+  if (original) row.append(extLink(original, t("original")));
+  if (mai) row.append(extLink(mai, t("mai")));
   const replies = Array.isArray(item.mai_reply_urls) ? item.mai_reply_urls.map(safeUrl).filter(Boolean) : [];
   replies.forEach((href, i) => {
-    row.append(extLink(href, replies.length > 1 ? `回复 ${i + 1}` : "回复"));
+    row.append(extLink(href, replyLabel(i + 1, replies.length)));
   });
   return row.childNodes.length ? row : null;
 }
@@ -183,12 +305,12 @@ function linkRow(item) {
 function metaLine(item) {
   const bits = [];
   const n = pageCount(item);
-  if (n) bits.push(document.createTextNode(`${n} 页`));
+  if (n) bits.push(document.createTextNode(pageCountLabel(n)));
   const label = dateLabel(item.original_date);
   if (label) {
     const time = document.createElement("time");
     time.dateTime = item.original_date;
-    time.title = "原帖日期";
+    time.title = t("dateTitle");
     time.textContent = label;
     bits.push(time);
   }
@@ -242,8 +364,8 @@ function card(item) {
     if (isNew(item.original_date)) {
       const badge = document.createElement("span");
       badge.className = "badge";
-      badge.textContent = "新";
-      badge.title = "近 7 天";
+      badge.textContent = t("new");
+      badge.title = t("newTitle");
       thumb.append(badge);
     }
     article.append(thumb);
@@ -256,20 +378,20 @@ function card(item) {
   if (Number.isInteger(item.part) && item.part > 0) {
     const part = document.createElement("p");
     part.className = "part";
-    part.textContent = `第 ${item.part} 部分`;
+    part.textContent = partLabel(item.part);
     body.append(part);
   }
   const h3 = document.createElement("h3");
   const titleLink = document.createElement("a");
   titleLink.className = "stretch";
-  titleLink.href = `#/${encodeURIComponent(item.slug)}`;
-  const titleText = textOf(item.title_zh) || item.slug;
+  titleLink.href = canonicalHash({ slug: item.slug }, state.lang);
+  const titleText = primaryTitle(item);
   titleLink.textContent = titleText;
-  if (isNew(item.original_date)) titleLink.setAttribute("aria-label", `${titleText}，新`);
+  if (isNew(item.original_date)) titleLink.setAttribute("aria-label", `${titleText}, ${t("new")}`);
   h3.append(titleLink);
   body.append(h3);
-  const en = optionalText("p", "en", item.title_en);
-  const summary = optionalText("p", "summary", item.summary_zh);
+  const en = optionalText("p", "en", secondaryTitle(item));
+  const summary = optionalText("p", "summary", summaryText(item));
   const meta = metaLine(item);
   const chips = chipList(item);
   if (en) body.append(en);
@@ -290,7 +412,7 @@ function unitsFor(list) {
     if (name) {
       let unit = seriesMap.get(name);
       if (!unit) {
-        unit = { kind: "series", name, items: [], date: 0 };
+        unit = { kind: "series", name, label: seriesLabel(item), items: [], date: 0 };
         seriesMap.set(name, unit);
         units.push(unit);
       }
@@ -334,7 +456,7 @@ function unitsFor(list) {
 function visibleItems() {
   const q = state.q.trim().toLowerCase();
   return state.items.filter((item) => {
-    if (state.cat !== "全部" && categoryOf(item) !== state.cat) return false;
+    if (state.cat !== ALL && categoryOf(item) !== state.cat) return false;
     if (q && !haystack(item).includes(q)) return false;
     return true;
   });
@@ -368,11 +490,11 @@ function renderStats() {
   });
   statsEl.replaceChildren();
   const tiles = [
-    [String(totalSets), "套"],
-    [String(totalPages), "页"]
+    [String(totalSets), t("sets")],
+    [String(totalPages), t("pages")]
   ];
   const updated = dateLabel(latest);
-  if (updated) tiles.push([updated, "最近更新"]);
+  if (updated) tiles.push([updated, t("updated")]);
   tiles.forEach(([value, label]) => {
     const tile = document.createElement("div");
     tile.className = "stat";
@@ -387,7 +509,7 @@ function renderStats() {
 
 function renderFilters() {
   const present = new Set(state.items.map(categoryOf).filter(Boolean));
-  const cats = ["全部", ...CATEGORY_ORDER.filter((cat) => present.has(cat) || CATEGORY_ORDER.includes(cat))];
+  const cats = [ALL, ...CATEGORY_ORDER.filter((cat) => present.has(cat) || CATEGORY_ORDER.includes(cat))];
   state.items.forEach((item) => {
     const cat = categoryOf(item);
     if (cat && !cats.includes(cat)) cats.push(cat);
@@ -398,7 +520,7 @@ function renderFilters() {
     btn.type = "button";
     btn.className = "filter";
     btn.dataset.cat = cat;
-    btn.textContent = cat;
+    btn.textContent = categoryLabel(cat);
     btn.setAttribute("aria-pressed", cat === state.cat ? "true" : "false");
     btn.addEventListener("click", () => {
       state.cat = cat;
@@ -421,7 +543,7 @@ function renderCatalog() {
   if (!list.length) {
     const p = document.createElement("p");
     p.className = "empty";
-    p.textContent = "没有匹配的图解";
+    p.textContent = t("empty");
     catalogEl.append(p);
   } else {
     const { ordered, uncategorized } = categorySequence(list);
@@ -434,8 +556,8 @@ function renderCatalog() {
       if (items.length) catalogEl.append(categorySection("", items));
     }
   }
-  const filtering = state.cat !== "全部" || state.q.trim();
-  resultEl.textContent = state.booted && filtering ? `${list.length} 套` : "";
+  const filtering = state.cat !== ALL || state.q.trim();
+  resultEl.textContent = state.booted && filtering ? countSets(list.length) : "";
 }
 
 function categorySection(name, items) {
@@ -445,9 +567,9 @@ function categorySection(name, items) {
     const head = document.createElement("div");
     head.className = "cat-head";
     const h2 = document.createElement("h2");
-    h2.textContent = name;
+    h2.textContent = categoryLabel(name);
     const count = document.createElement("span");
-    count.textContent = `${items.length} 套`;
+    count.textContent = countSets(items.length);
     head.append(h2, count);
     section.append(head);
   }
@@ -455,10 +577,10 @@ function categorySection(name, items) {
     if (block.kind === "series") {
       const box = document.createElement("section");
       box.className = "series";
-      box.setAttribute("aria-label", block.name);
+      box.setAttribute("aria-label", block.label || block.name);
       const label = document.createElement("p");
       label.className = "series-name";
-      label.textContent = block.name;
+      label.textContent = block.label || block.name;
       const grid = document.createElement("div");
       grid.className = "cards";
       block.items.forEach((item) => grid.append(card(item)));
@@ -478,17 +600,17 @@ function copyButton() {
   const button = document.createElement("button");
   button.type = "button";
   button.className = "copy";
-  button.textContent = "复制链接";
+  button.textContent = t("copy");
   button.addEventListener("click", async () => {
     const url = location.href;
     try {
       await navigator.clipboard.writeText(url);
-      button.textContent = "已复制";
+      button.textContent = t("copied");
     } catch (e) {
-      button.textContent = "请从地址栏复制";
+      button.textContent = t("copyFail");
     }
     window.setTimeout(() => {
-      button.textContent = "复制链接";
+      button.textContent = t("copy");
     }, 1600);
   });
   return button;
@@ -498,13 +620,13 @@ function buildSet(item) {
   const frag = document.createDocumentFragment();
   const back = document.createElement("a");
   back.className = "back";
-  back.href = "#/";
-  back.textContent = "全部图解";
+  back.href = canonicalHash(null, state.lang);
+  back.textContent = t("back");
   frag.append(back);
 
   const kickerBits = [];
-  if (seriesName(item)) kickerBits.push(seriesName(item));
-  if (Number.isInteger(item.part) && item.part > 0) kickerBits.push(`第 ${item.part} 部分`);
+  if (seriesLabel(item)) kickerBits.push(seriesLabel(item));
+  if (Number.isInteger(item.part) && item.part > 0) kickerBits.push(partLabel(item.part));
   if (kickerBits.length) {
     const kicker = document.createElement("p");
     kicker.className = "kicker";
@@ -516,11 +638,11 @@ function buildSet(item) {
   title.className = "set-title";
   title.id = "set-title";
   title.tabIndex = -1;
-  title.textContent = textOf(item.title_zh) || item.slug;
+  title.textContent = primaryTitle(item);
   frag.append(title);
 
-  const en = optionalText("p", "set-en", item.title_en);
-  const summary = optionalText("p", "set-summary", item.summary_zh);
+  const en = optionalText("p", "set-en", secondaryTitle(item));
+  const summary = optionalText("p", "set-summary", summaryText(item));
   const meta = metaLine(item);
   if (en) frag.append(en);
   if (summary) frag.append(summary);
@@ -535,13 +657,13 @@ function buildSet(item) {
   if (pages.length && topicsOf(item).length) {
     const nav = document.createElement("nav");
     nav.className = "toc";
-    nav.setAttribute("aria-label", "页主题");
+    nav.setAttribute("aria-label", t("toc"));
     pages.forEach((_, index) => {
       const n = index + 1;
       const topic = topicAt(item, index);
       if (!topic) return;
       const a = document.createElement("a");
-      a.href = `#/${encodeURIComponent(item.slug)}/${n}`;
+      a.href = canonicalHash({ slug: item.slug, page: n }, state.lang);
       a.dataset.page = String(n);
       a.textContent = `${n} ${topic}`;
       nav.append(a);
@@ -561,7 +683,7 @@ function buildSet(item) {
       const button = document.createElement("button");
       button.type = "button";
       button.className = "page-open";
-      button.setAttribute("aria-label", `${altText(item, index)}，放大查看`);
+      button.setAttribute("aria-label", `${altText(item, index)}, ${t("enlarge")}`);
       button.addEventListener("click", () => openLightbox(item, index, button));
       const img = document.createElement("img");
       img.src = src;
@@ -627,13 +749,13 @@ function showMissing() {
   setEl.replaceChildren();
   const back = document.createElement("a");
   back.className = "back";
-  back.href = "#/";
-  back.textContent = "全部图解";
+  back.href = canonicalHash(null, state.lang);
+  back.textContent = t("back");
   const p = document.createElement("p");
   p.className = "empty";
-  p.textContent = "没有这一套";
+  p.textContent = t("missing");
   setEl.append(back, p);
-  document.title = `没有这一套 · ${HOME_TITLE}`;
+  document.title = `${t("missing")} · ${homeTitle()}`;
 }
 
 function renderRoute() {
@@ -645,7 +767,7 @@ function renderRoute() {
     setEl.hidden = true;
     setEl.replaceChildren();
     homeEl.hidden = false;
-    document.title = HOME_TITLE;
+    document.title = homeTitle();
     scrollToY(state.homeScroll || 0, false);
     return;
   }
@@ -661,7 +783,7 @@ function renderRoute() {
     homeEl.hidden = true;
     setEl.hidden = false;
     setEl.replaceChildren(buildSet(item));
-    document.title = `${textOf(item.title_zh) || slug} · ${HOME_TITLE}`;
+    document.title = `${primaryTitle(item)} · ${homeTitle()}`;
     scrollToY(0, false);
     setupObserver();
     const heading = document.getElementById("set-title");
@@ -731,9 +853,9 @@ function paintLightbox() {
   lbTopic.textContent = topic;
   lbPrev.disabled = index <= 0;
   lbNext.disabled = index >= pages.length - 1;
-  const label = topic
-    ? `第 ${index + 1} 页，共 ${pages.length} 页，${topic}`
-    : `第 ${index + 1} 页，共 ${pages.length} 页`;
+  const label = state.lang === "en"
+    ? (topic ? `Page ${index + 1} of ${pages.length}, ${topic}` : `Page ${index + 1} of ${pages.length}`)
+    : (topic ? `第 ${index + 1} 页，共 ${pages.length} 页，${topic}` : `第 ${index + 1} 页，共 ${pages.length} 页`);
   lbDialog.setAttribute("aria-label", label);
   applyTransform();
   const prevSrc = pages[index - 1];
@@ -908,7 +1030,11 @@ function currentTheme() {
 function syncThemeButton() {
   const button = document.getElementById("theme");
   const dark = currentTheme() === "dark";
-  button.setAttribute("aria-label", dark ? "切换到浅色" : "切换到深色");
+  button.setAttribute("aria-label", dark ? t("themeToLight") : t("themeToDark"));
+  const lightLabel = button.querySelector(".when-light");
+  const darkLabel = button.querySelector(".when-dark");
+  if (lightLabel) lightLabel.textContent = t("themeDark");
+  if (darkLabel) darkLabel.textContent = t("themeLight");
   const meta = document.querySelector('meta[name="theme-color"]');
   if (meta) meta.setAttribute("content", dark ? "#13110f" : "#f4f1ec");
 }
@@ -953,11 +1079,25 @@ function bindScrollMemory() {
     if (!href.startsWith("#/")) return;
     let raw = href.slice(1);
     try { raw = decodeURIComponent(raw); } catch (e) { /* 保持原样 */ }
-    const dest = raw.split("/").filter(Boolean)[0] || "";
+    const parts = raw.split("/").filter(Boolean);
+    if (parts[0] === "zh" || parts[0] === "en") parts.shift();
+    const dest = parts[0] || "";
     if (!dest) return;
     if (!parseRoute().slug) state.homeScroll = window.scrollY;
   });
   window.addEventListener("hashchange", () => {
+    const route = parseRoute();
+    if (route.lang && route.lang !== state.lang) {
+      state.lang = route.lang;
+      persistLang();
+      applyChrome();
+      if (state.booted) {
+        renderStats();
+        renderFilters();
+        renderCatalog();
+        state.currentSlug = "";
+      }
+    }
     if (state.items.length) renderRoute();
   });
 }
@@ -965,21 +1105,151 @@ function bindScrollMemory() {
 function showLoadError() {
   const p = document.createElement("p");
   p.className = "error";
-  p.textContent = "没有载入 data.json。";
+  p.textContent = t("loadError");
   catalogEl.replaceChildren(p);
 }
 
+function persistLang() {
+  try { localStorage.setItem("lang", state.lang); } catch (e) { /* 忽略 */ }
+}
+
+function storedLang() {
+  try {
+    const saved = localStorage.getItem("lang");
+    if (saved === "zh" || saved === "en") return saved;
+  } catch (e) { /* 忽略 */ }
+  return "";
+}
+
+function browserLang() {
+  const nav = (navigator.language || "").toLowerCase();
+  return nav.startsWith("en") ? "en" : "zh";
+}
+
+function fillRich(el, parts) {
+  el.replaceChildren();
+  parts.forEach((part) => {
+    if (typeof part === "string") el.append(document.createTextNode(part));
+    else el.append(part);
+  });
+}
+
+function applyChrome() {
+  const lang = state.lang === "en" ? "en" : "zh";
+  document.documentElement.lang = lang === "en" ? "en" : "zh-CN";
+  const brand = document.getElementById("brand-name");
+  if (brand) brand.textContent = t("brand");
+  const brandLink = document.getElementById("brand-link");
+  if (brandLink) brandLink.href = canonicalHash(null, state.lang);
+  const skip = document.getElementById("skip");
+  if (skip) skip.textContent = t("skip");
+  const intro = document.getElementById("intro");
+  if (intro) {
+    if (lang === "en") {
+      fillRich(intro, [
+        "Engineering cards by ",
+        extLink("https://x.com/vineerpasam", "Vineer (@vineerpasam)"),
+        ". Chinese versions by ",
+        extLink("https://x.com/MaiYangAI", "@MaiYangAI"),
+        " keep the original layout and were posted on X as quotes of the originals."
+      ]);
+    } else {
+      fillRich(intro, [
+        "这些是 ",
+        extLink("https://x.com/vineerpasam", "Vineer（@vineerpasam）"),
+        " 的工程图卡。中文版由 ",
+        extLink("https://x.com/MaiYangAI", "@MaiYangAI"),
+        " 翻译，版式与原卡一致，并在 X 上引用原帖发布。"
+      ]);
+    }
+  }
+  const footer = document.getElementById("footer-note");
+  if (footer) {
+    if (lang === "en") {
+      fillRich(footer, [
+        "Original cards by ",
+        extLink("https://x.com/vineerpasam", "Vineer (@vineerpasam)"),
+        ". Chinese versions by ",
+        extLink("https://x.com/MaiYangAI", "@MaiYangAI"),
+        "."
+      ]);
+    } else {
+      fillRich(footer, [
+        "原卡作者 ",
+        extLink("https://x.com/vineerpasam", "Vineer（@vineerpasam）"),
+        "。中文版 ",
+        extLink("https://x.com/MaiYangAI", "@MaiYangAI"),
+        "。"
+      ]);
+    }
+  }
+  searchEl.placeholder = t("search");
+  searchEl.setAttribute("aria-label", t("search"));
+  filtersEl.setAttribute("aria-label", t("filters"));
+  const langGroup = document.getElementById("lang");
+  if (langGroup) langGroup.setAttribute("aria-label", t("langGroup"));
+  const zhBtn = document.getElementById("lang-zh");
+  const enBtn = document.getElementById("lang-en");
+  if (zhBtn) zhBtn.setAttribute("aria-pressed", lang === "zh" ? "true" : "false");
+  if (enBtn) enBtn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+  lbClose.textContent = t("close");
+  lbZoomIn.setAttribute("aria-label", t("zoomIn"));
+  lbZoomOut.setAttribute("aria-label", t("zoomOut"));
+  lbPrev.setAttribute("aria-label", t("prev"));
+  lbNext.setAttribute("aria-label", t("next"));
+  lbClose.setAttribute("aria-label", t("close"));
+  if (lightbox.hidden) lbDialog.setAttribute("aria-label", t("lightbox"));
+  syncThemeButton();
+  if (!parseRoute().slug) document.title = homeTitle();
+}
+
+function chooseLang(lang) {
+  if (lang !== "zh" && lang !== "en") return;
+  const route = parseRoute();
+  const next = canonicalHash(route, lang);
+  if (lang !== state.lang) {
+    state.lang = lang;
+    persistLang();
+    applyChrome();
+    if (state.booted) {
+      renderStats();
+      renderFilters();
+      renderCatalog();
+      state.currentSlug = "";
+    }
+  }
+  if ((location.hash || "#/") !== next) location.hash = next;
+  else if (state.booted) renderRoute();
+}
+
+function bindLang() {
+  document.getElementById("lang-zh").addEventListener("click", () => chooseLang("zh"));
+  document.getElementById("lang-en").addEventListener("click", () => chooseLang("en"));
+}
+
+function ensureLangInHash() {
+  const route = parseRoute();
+  const next = canonicalHash(route, state.lang);
+  if ((location.hash || "#/") !== next) history.replaceState(null, "", next);
+}
+
 async function init() {
+  const route = parseRoute();
+  state.lang = route.lang || storedLang() || browserLang();
+  persistLang();
+  bindLang();
   bindTheme();
   bindLightbox();
   bindSearch();
   bindScrollMemory();
+  applyChrome();
   try {
     const response = await fetch("data.json", { cache: "no-cache" });
     if (!response.ok) throw new Error(String(response.status));
     const data = await response.json();
     const list = Array.isArray(data.series) ? data.series : [];
     state.items = list.filter((item) => item && typeof item.slug === "string" && item.slug);
+    state.categories = data.categories && typeof data.categories === "object" ? data.categories : {};
   } catch (e) {
     showLoadError();
     return;
@@ -988,6 +1258,7 @@ async function init() {
   renderFilters();
   renderCatalog();
   state.booted = true;
+  ensureLangInHash();
   renderRoute();
 }
 

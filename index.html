@@ -3,25 +3,26 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Vineer 图解中文</title>
-  <meta name="description" content="Vineer（@vineerpasam）「X in N pages」工程图解的中文版，版式与原卡一致。中文由 @MaiYangAI 翻译，并在 X 上引用原帖发布。">
-  <link rel="canonical" href="https://yangwenmai.github.io/vineer-pages-zh/">
+  <title>Vineer Cards</title>
+  <meta name="description" content="Vineer（@vineerpasam）的工程图卡，含 @MaiYangAI 的中文版。Engineering cards by Vineer, with Chinese versions by @MaiYangAI.">
+  <link rel="canonical" href="https://yangwenmai.github.io/vineer-cards/">
   <meta name="theme-color" content="#f4f1ec">
-  <meta property="og:site_name" content="Vineer 图解中文">
-  <meta property="og:title" content="Vineer 图解中文">
-  <meta property="og:description" content="Vineer（@vineerpasam）「X in N pages」工程图解的中文版，版式与原卡一致。中文由 @MaiYangAI 翻译。">
+  <meta property="og:site_name" content="Vineer Cards">
+  <meta property="og:title" content="Vineer Cards">
+  <meta property="og:description" content="Engineering cards by Vineer (@vineerpasam), with Chinese versions by @MaiYangAI.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
-  <meta property="og:url" content="https://yangwenmai.github.io/vineer-pages-zh/">
-  <meta property="og:image" content="https://yangwenmai.github.io/vineer-pages-zh/og.jpg">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:url" content="https://yangwenmai.github.io/vineer-cards/">
+  <meta property="og:image" content="https://yangwenmai.github.io/vineer-cards/og.jpg">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="600">
   <meta property="og:image:height" content="777">
   <meta property="og:image:alt" content="十页讲后端工程（第 2 部分）">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Vineer 图解中文">
-  <meta name="twitter:description" content="Vineer（@vineerpasam）「X in N pages」工程图解的中文版，版式与原卡一致。中文由 @MaiYangAI 翻译。">
-  <meta name="twitter:image" content="https://yangwenmai.github.io/vineer-pages-zh/og.jpg">
+  <meta name="twitter:title" content="Vineer Cards">
+  <meta name="twitter:description" content="Engineering cards by Vineer (@vineerpasam), with Chinese versions by @MaiYangAI.">
+  <meta name="twitter:image" content="https://yangwenmai.github.io/vineer-cards/og.jpg">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/site.css">
   <script>
@@ -39,19 +40,25 @@
   </script>
 </head>
 <body>
-  <a class="skip" href="#app">跳到内容</a>
+  <a class="skip" id="skip" href="#app">跳到内容</a>
   <header class="top">
     <div class="wrap bar">
-      <h1 class="brand"><a href="#/"><span class="mark" aria-hidden="true"></span>Vineer 图解中文</a></h1>
-      <button type="button" id="theme">
-        <span class="when-light">深色</span>
-        <span class="when-dark">浅色</span>
-      </button>
+      <h1 class="brand"><a id="brand-link" href="#/"><span class="mark" aria-hidden="true"></span><span id="brand-name">Vineer Cards</span></a></h1>
+      <div class="tools">
+        <div class="lang" role="group" id="lang" aria-label="语言">
+          <button type="button" id="lang-zh" aria-pressed="true">中文</button>
+          <button type="button" id="lang-en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" id="theme">
+          <span class="when-light">深色</span>
+          <span class="when-dark">浅色</span>
+        </button>
+      </div>
     </div>
   </header>
   <main id="app" class="wrap">
     <div id="home">
-      <p class="intro">这些是 <a href="https://x.com/vineerpasam" target="_blank" rel="noopener noreferrer">Vineer（@vineerpasam）</a>「X in N pages」工程图解的中文版，版式与原卡一致。中文由 <a href="https://x.com/MaiYangAI" target="_blank" rel="noopener noreferrer">@MaiYangAI</a> 翻译，并在 X 上引用原帖发布。</p>
+      <p class="intro" id="intro"></p>
       <div id="stats" class="stats"></div>
       <div class="toolbar">
         <div id="filters" class="filters" role="group" aria-label="分类"></div>
@@ -59,13 +66,13 @@
       </div>
       <p id="result" class="result" aria-live="polite"></p>
       <div id="catalog"></div>
-      <noscript><p class="error">需要开启 JavaScript，页面才能从 data.json 列出图解。</p></noscript>
+      <noscript><p class="error">需要 JavaScript 才能从 data.json 列出图卡。JavaScript is required to load the cards from data.json.</p></noscript>
     </div>
     <article id="set" hidden></article>
   </main>
   <footer class="foot">
     <div class="wrap">
-      <p>原卡作者 <a href="https://x.com/vineerpasam" target="_blank" rel="noopener noreferrer">Vineer（@vineerpasam）</a>。中文版 <a href="https://x.com/MaiYangAI" target="_blank" rel="noopener noreferrer">@MaiYangAI</a>。</p>
+      <p id="footer-note"></p>
     </div>
   </footer>
 

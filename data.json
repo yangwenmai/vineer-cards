@@ -1,4 +1,10 @@
 {
+  "categories": {
+    "后端与系统设计": "Backend & System Design",
+    "网络与基础设施": "Networking & Infrastructure",
+    "AI 工程": "AI Engineering",
+    "其他": "Other"
+  },
   "series": [
     {
       "slug": "backend-engineering-part-1",
@@ -7,7 +13,9 @@
       "part": 1,
       "series": "十页讲后端工程",
       "category": "后端与系统设计",
+      "category_en": "Backend & System Design",
       "summary_zh": "讲后端做什么，以及 HTTP、API、并发、数据库、索引、登录和权限、缓存、队列和任务、存储文件。",
+      "summary_en": "Covers what backend work is, plus HTTP, APIs, concurrency, databases, indexes, login and permissions, caching, queues and jobs, and file storage.",
       "topics": [
         "后端做什么",
         "HTTP",
@@ -19,6 +27,18 @@
         "缓存",
         "队列和任务",
         "存储文件"
+      ],
+      "topics_en": [
+        "What a backend does",
+        "HTTP",
+        "APIs",
+        "Concurrency",
+        "Databases",
+        "Indexes",
+        "Login and permissions",
+        "Caching",
+        "Queues and jobs",
+        "Storing files"
       ],
       "pages": 10,
       "original_url": "https://x.com/vineerpasam/status/2127685564145283559",
@@ -43,6 +63,21 @@
           "images/backend-engineering-part-1/p10.webp"
         ]
       },
+      "images_en": {
+        "cover": "images-en/backend-engineering-part-1/cover.webp",
+        "pages": [
+          "images-en/backend-engineering-part-1/p01.webp",
+          "images-en/backend-engineering-part-1/p02.webp",
+          "images-en/backend-engineering-part-1/p03.webp",
+          "images-en/backend-engineering-part-1/p04.webp",
+          "images-en/backend-engineering-part-1/p05.webp",
+          "images-en/backend-engineering-part-1/p06.webp",
+          "images-en/backend-engineering-part-1/p07.webp",
+          "images-en/backend-engineering-part-1/p08.webp",
+          "images-en/backend-engineering-part-1/p09.webp",
+          "images-en/backend-engineering-part-1/p10.webp"
+        ]
+      },
       "translation": "translations/backend-engineering-part-1.md"
     },
     {
@@ -52,7 +87,9 @@
       "part": 2,
       "series": "十页讲后端工程",
       "category": "后端与系统设计",
+      "category_en": "Backend & System Design",
       "summary_zh": "讲向外扩展、复制、分片、限流、安全重试、一致性、实时更新、可观测性、安全发布和安全基础。",
+      "summary_en": "Covers scaling out, replication, sharding, rate limiting, safe retries, consistency, real-time updates, observability, deploying safely, and security basics.",
       "topics": [
         "向外扩展",
         "复制",
@@ -64,6 +101,18 @@
         "可观测性",
         "安全发布",
         "安全基础"
+      ],
+      "topics_en": [
+        "Scaling out",
+        "Replication",
+        "Sharding",
+        "Rate limiting",
+        "Safe retries",
+        "Consistency",
+        "Real-time updates",
+        "Observability",
+        "Deploying safely",
+        "Security basics"
       ],
       "pages": 10,
       "original_url": "https://x.com/vineerpasam/status/2127831671429124193",
@@ -88,6 +137,21 @@
           "images/backend-engineering-part-2/p10.webp"
         ]
       },
+      "images_en": {
+        "cover": "images-en/backend-engineering-part-2/cover.webp",
+        "pages": [
+          "images-en/backend-engineering-part-2/p01.webp",
+          "images-en/backend-engineering-part-2/p02.webp",
+          "images-en/backend-engineering-part-2/p03.webp",
+          "images-en/backend-engineering-part-2/p04.webp",
+          "images-en/backend-engineering-part-2/p05.webp",
+          "images-en/backend-engineering-part-2/p06.webp",
+          "images-en/backend-engineering-part-2/p07.webp",
+          "images-en/backend-engineering-part-2/p08.webp",
+          "images-en/backend-engineering-part-2/p09.webp",
+          "images-en/backend-engineering-part-2/p10.webp"
+        ]
+      },
       "translation": "translations/backend-engineering-part-2.md"
     },
     {
@@ -97,13 +161,22 @@
       "part": 1,
       "series": "五页讲系统设计",
       "category": "后端与系统设计",
+      "category_en": "Backend & System Design",
       "summary_zh": "讲扩展、缓存、数据库、数据扩展和流量高峰。",
+      "summary_en": "Covers scaling, caching, databases, data scaling, and traffic spikes.",
       "topics": [
         "谈扩展",
         "谈缓存",
         "谈数据库",
         "谈数据扩展",
         "谈流量高峰"
+      ],
+      "topics_en": [
+        "On scaling",
+        "On caching",
+        "On databases",
+        "On scaling data",
+        "On traffic spikes"
       ],
       "pages": 5,
       "original_url": "https://x.com/vineerpasam/status/2126650898353197156",
@@ -120,6 +193,16 @@
           "images/system-design-part-1/p05.webp"
         ]
       },
+      "images_en": {
+        "cover": "images-en/system-design-part-1/cover.webp",
+        "pages": [
+          "images-en/system-design-part-1/p01.webp",
+          "images-en/system-design-part-1/p02.webp",
+          "images-en/system-design-part-1/p03.webp",
+          "images-en/system-design-part-1/p04.webp",
+          "images-en/system-design-part-1/p05.webp"
+        ]
+      },
       "translation": "translations/system-design-part-1.md"
     },
     {
@@ -129,13 +212,22 @@
       "part": 2,
       "series": "五页讲系统设计",
       "category": "后端与系统设计",
+      "category_en": "Backend & System Design",
       "summary_zh": "讲 API、实时通信、微服务、安全和监控。",
+      "summary_en": "Covers APIs, realtime communication, microservices, security, and monitoring.",
       "topics": [
         "谈 API",
         "谈实时通信",
         "谈微服务",
         "谈安全",
         "谈监控"
+      ],
+      "topics_en": [
+        "On APIs",
+        "On realtime communication",
+        "On microservices",
+        "On security",
+        "On monitoring"
       ],
       "pages": 5,
       "original_url": "https://x.com/vineerpasam/status/2126861105561800727",
@@ -154,6 +246,16 @@
           "images/system-design-part-2/p05.webp"
         ]
       },
+      "images_en": {
+        "cover": "images-en/system-design-part-2/cover.webp",
+        "pages": [
+          "images-en/system-design-part-2/p01.webp",
+          "images-en/system-design-part-2/p02.webp",
+          "images-en/system-design-part-2/p03.webp",
+          "images-en/system-design-part-2/p04.webp",
+          "images-en/system-design-part-2/p05.webp"
+        ]
+      },
       "translation": "translations/system-design-part-2.md"
     },
     {
@@ -163,13 +265,22 @@
       "part": null,
       "series": null,
       "category": "后端与系统设计",
+      "category_en": "Backend & System Design",
       "summary_zh": "讲怎样识别信号，以及读取、写入和数据、高负载和故障时用什么系统设计模式。",
+      "summary_en": "Covers how to spot the signal, and which system design patterns to use for reads, writes and data, heavy load, and failures.",
       "topics": [
         "识别信号",
         "读取",
         "写入和数据",
         "高负载",
         "故障"
+      ],
+      "topics_en": [
+        "Spotting the signal",
+        "Reads",
+        "Writes and data",
+        "Heavy load",
+        "Failures"
       ],
       "pages": 5,
       "original_url": "https://x.com/vineerpasam/status/2127650972847718612",
@@ -188,6 +299,16 @@
           "images/system-design-patterns/p05.webp"
         ]
       },
+      "images_en": {
+        "cover": "images-en/system-design-patterns/cover.webp",
+        "pages": [
+          "images-en/system-design-patterns/p01.webp",
+          "images-en/system-design-patterns/p02.webp",
+          "images-en/system-design-patterns/p03.webp",
+          "images-en/system-design-patterns/p04.webp",
+          "images-en/system-design-patterns/p05.webp"
+        ]
+      },
       "translation": "translations/system-design-patterns.md"
     },
     {
@@ -197,13 +318,22 @@
       "part": null,
       "series": null,
       "category": "网络与基础设施",
+      "category_en": "Networking & Infrastructure",
       "summary_zh": "讲限流是什么、为什么需要它，以及窗口计数器、令牌桶与漏桶、跨多台服务器、响应与策略。",
+      "summary_en": "Covers what a rate limiter is and why it exists, plus window counters, token and leaky buckets, working across many servers, and responses and policy.",
       "topics": [
         "是什么，为什么需要它",
         "窗口计数器",
         "令牌桶与漏桶",
         "跨多台服务器",
         "响应与策略"
+      ],
+      "topics_en": [
+        "What it is and why it exists",
+        "Window counters",
+        "Token and leaky buckets",
+        "Across many servers",
+        "Responses and policy"
       ],
       "pages": 5,
       "original_url": "https://x.com/vineerpasam/status/2127417844833108401",
@@ -222,6 +352,16 @@
           "images/rate-limiter/p05.webp"
         ]
       },
+      "images_en": {
+        "cover": "images-en/rate-limiter/cover.webp",
+        "pages": [
+          "images-en/rate-limiter/p01.webp",
+          "images-en/rate-limiter/p02.webp",
+          "images-en/rate-limiter/p03.webp",
+          "images-en/rate-limiter/p04.webp",
+          "images-en/rate-limiter/p05.webp"
+        ]
+      },
       "translation": "translations/rate-limiter.md"
     },
     {
@@ -231,13 +371,22 @@
       "part": null,
       "series": null,
       "category": "网络与基础设施",
+      "category_en": "Networking & Infrastructure",
       "summary_zh": "讲 Docker 为什么存在，以及 image、运行容器、网络与 Compose、交付到生产。",
+      "summary_en": "Covers why Docker exists, plus images, running containers, networking and Compose, and shipping to production.",
       "topics": [
         "它为什么存在",
         "image",
         "运行容器",
         "网络与 Compose",
         "交付到生产"
+      ],
+      "topics_en": [
+        "Why it exists",
+        "images",
+        "Running containers",
+        "Networking and Compose",
+        "Shipping to production"
       ],
       "pages": 5,
       "original_url": "https://x.com/vineerpasam/status/2127307360804958616",
@@ -256,6 +405,16 @@
           "images/docker/p05.webp"
         ]
       },
+      "images_en": {
+        "cover": "images-en/docker/cover.webp",
+        "pages": [
+          "images-en/docker/p01.webp",
+          "images-en/docker/p02.webp",
+          "images-en/docker/p03.webp",
+          "images-en/docker/p04.webp",
+          "images-en/docker/p05.webp"
+        ]
+      },
       "translation": "translations/docker.md"
     },
     {
@@ -265,11 +424,20 @@
       "part": null,
       "series": null,
       "category": "网络与基础设施",
+      "category_en": "Networking & Infrastructure",
       "summary_zh": "讲互联网、DNS、TCP 和 UDP、HTTP、TLS 是怎么跑起来的。",
+      "summary_en": "Covers how the internet, DNS, TCP and UDP, HTTP, and TLS actually work.",
       "topics": [
         "互联网",
         "DNS",
         "TCP 和 UDP",
+        "HTTP",
+        "TLS"
+      ],
+      "topics_en": [
+        "The internet",
+        "DNS",
+        "TCP and UDP",
         "HTTP",
         "TLS"
       ],
@@ -288,6 +456,16 @@
           "images/networking/p05.webp"
         ]
       },
+      "images_en": {
+        "cover": "images-en/networking/cover.webp",
+        "pages": [
+          "images-en/networking/p01.webp",
+          "images-en/networking/p02.webp",
+          "images-en/networking/p03.webp",
+          "images-en/networking/p04.webp",
+          "images-en/networking/p05.webp"
+        ]
+      },
       "translation": "translations/networking.md"
     },
     {
@@ -297,13 +475,22 @@
       "part": null,
       "series": null,
       "category": "AI 工程",
+      "category_en": "AI Engineering",
       "summary_zh": "讲 harness 是什么，以及上下文、工具、反馈和长时间运行的 agent。",
+      "summary_en": "Covers what a harness is, plus context, tools, feedback, and long-running agents.",
       "topics": [
         "harness 是什么",
         "上下文",
         "工具",
         "反馈",
         "长时间运行的 agent"
+      ],
+      "topics_en": [
+        "What a harness is",
+        "Context",
+        "Tools",
+        "Feedback",
+        "Long-running agents"
       ],
       "pages": 5,
       "original_url": "https://x.com/vineerpasam/status/2127110215455985751",
@@ -322,6 +509,16 @@
           "images/harness-engineering/p05.webp"
         ]
       },
+      "images_en": {
+        "cover": "images-en/harness-engineering/cover.webp",
+        "pages": [
+          "images-en/harness-engineering/p01.webp",
+          "images-en/harness-engineering/p02.webp",
+          "images-en/harness-engineering/p03.webp",
+          "images-en/harness-engineering/p04.webp",
+          "images-en/harness-engineering/p05.webp"
+        ]
+      },
       "translation": "translations/harness-engineering.md"
     },
     {
@@ -331,13 +528,22 @@
       "part": null,
       "series": null,
       "category": "AI 工程",
+      "category_en": "AI Engineering",
       "summary_zh": "讲 LLM、RAG、智能体、评测、微调与推理。",
+      "summary_en": "Covers LLMs, RAG, agents, evals, and fine-tuning and inference.",
       "topics": [
         "谈 LLM",
         "谈 RAG",
         "谈智能体",
         "谈评测",
         "谈微调与推理"
+      ],
+      "topics_en": [
+        "On LLMs",
+        "On RAG",
+        "On agents",
+        "On evals",
+        "On fine-tuning and inference"
       ],
       "pages": 5,
       "original_url": "https://x.com/vineerpasam/status/2127010361530519958",
@@ -354,6 +560,16 @@
           "images/ai-engineering/p05.webp"
         ]
       },
+      "images_en": {
+        "cover": "images-en/ai-engineering/cover.webp",
+        "pages": [
+          "images-en/ai-engineering/p01.webp",
+          "images-en/ai-engineering/p02.webp",
+          "images-en/ai-engineering/p03.webp",
+          "images-en/ai-engineering/p04.webp",
+          "images-en/ai-engineering/p05.webp"
+        ]
+      },
       "translation": "translations/ai-engineering.md"
     },
     {
@@ -363,13 +579,22 @@
       "part": null,
       "series": null,
       "category": "其他",
+      "category_en": "Other",
       "summary_zh": "讲神经可塑性是什么，突触和结构怎样改变，以及关键期、学习与恢复。",
+      "summary_en": "Covers what neuroplasticity is, how synapses and structure change, plus critical periods, learning, and recovery.",
       "topics": [
         "是什么",
         "突触怎样改变",
         "结构怎样改变",
         "关键期",
         "学习与恢复"
+      ],
+      "topics_en": [
+        "What it is",
+        "How synapses change",
+        "How structure changes",
+        "Critical periods",
+        "Learning and recovery"
       ],
       "pages": 5,
       "original_url": "https://x.com/vineerpasam/status/2127471409454813604",
@@ -386,6 +611,16 @@
           "images/neuroplasticity/p03.webp",
           "images/neuroplasticity/p04.webp",
           "images/neuroplasticity/p05.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/neuroplasticity/cover.webp",
+        "pages": [
+          "images-en/neuroplasticity/p01.webp",
+          "images-en/neuroplasticity/p02.webp",
+          "images-en/neuroplasticity/p03.webp",
+          "images-en/neuroplasticity/p04.webp",
+          "images-en/neuroplasticity/p05.webp"
         ]
       },
       "translation": "translations/neuroplasticity.md"
