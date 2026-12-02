@@ -1,0 +1,394 @@
+{
+  "series": [
+    {
+      "slug": "backend-engineering-part-1",
+      "title_zh": "十页讲后端工程（第 1 部分）",
+      "title_en": "Backend Engineering in 10 pages",
+      "part": 1,
+      "series": "十页讲后端工程",
+      "category": "后端与系统设计",
+      "summary_zh": "讲后端做什么，以及 HTTP、API、并发、数据库、索引、登录和权限、缓存、队列和任务、存储文件。",
+      "topics": [
+        "后端做什么",
+        "HTTP",
+        "API",
+        "并发",
+        "数据库",
+        "索引",
+        "登录和权限",
+        "缓存",
+        "队列和任务",
+        "存储文件"
+      ],
+      "pages": 10,
+      "original_url": "https://x.com/vineerpasam/status/2127685564145283559",
+      "original_date": "2026-12-01T16:45:43+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2127729060885545441",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2127729628257399275",
+        "https://x.com/MaiYangAI/status/2127729777893425330"
+      ],
+      "images": {
+        "cover": "images/backend-engineering-part-1/cover.webp",
+        "pages": [
+          "images/backend-engineering-part-1/p01.webp",
+          "images/backend-engineering-part-1/p02.webp",
+          "images/backend-engineering-part-1/p03.webp",
+          "images/backend-engineering-part-1/p04.webp",
+          "images/backend-engineering-part-1/p05.webp",
+          "images/backend-engineering-part-1/p06.webp",
+          "images/backend-engineering-part-1/p07.webp",
+          "images/backend-engineering-part-1/p08.webp",
+          "images/backend-engineering-part-1/p09.webp",
+          "images/backend-engineering-part-1/p10.webp"
+        ]
+      },
+      "translation": "translations/backend-engineering-part-1.md"
+    },
+    {
+      "slug": "backend-engineering-part-2",
+      "title_zh": "十页讲后端工程（第 2 部分）",
+      "title_en": "Backend Engineering, part 2",
+      "part": 2,
+      "series": "十页讲后端工程",
+      "category": "后端与系统设计",
+      "summary_zh": "讲向外扩展、复制、分片、限流、安全重试、一致性、实时更新、可观测性、安全发布和安全基础。",
+      "topics": [
+        "向外扩展",
+        "复制",
+        "分片",
+        "限流",
+        "安全重试",
+        "一致性",
+        "实时更新",
+        "可观测性",
+        "安全发布",
+        "安全基础"
+      ],
+      "pages": 10,
+      "original_url": "https://x.com/vineerpasam/status/2127831671429124193",
+      "original_date": "2026-12-02T02:26:18+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2127898426322960871",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2127898864736981147",
+        "https://x.com/MaiYangAI/status/2127899008672944209"
+      ],
+      "images": {
+        "cover": "images/backend-engineering-part-2/cover.webp",
+        "pages": [
+          "images/backend-engineering-part-2/p01.webp",
+          "images/backend-engineering-part-2/p02.webp",
+          "images/backend-engineering-part-2/p03.webp",
+          "images/backend-engineering-part-2/p04.webp",
+          "images/backend-engineering-part-2/p05.webp",
+          "images/backend-engineering-part-2/p06.webp",
+          "images/backend-engineering-part-2/p07.webp",
+          "images/backend-engineering-part-2/p08.webp",
+          "images/backend-engineering-part-2/p09.webp",
+          "images/backend-engineering-part-2/p10.webp"
+        ]
+      },
+      "translation": "translations/backend-engineering-part-2.md"
+    },
+    {
+      "slug": "system-design-part-1",
+      "title_zh": "五页讲系统设计（第一部分）",
+      "title_en": "system design in 5 pages",
+      "part": 1,
+      "series": "五页讲系统设计",
+      "category": "后端与系统设计",
+      "summary_zh": "讲扩展、缓存、数据库、数据扩展和流量高峰。",
+      "topics": [
+        "谈扩展",
+        "谈缓存",
+        "谈数据库",
+        "谈数据扩展",
+        "谈流量高峰"
+      ],
+      "pages": 5,
+      "original_url": "https://x.com/vineerpasam/status/2126650898353197156",
+      "original_date": "2026-11-28T20:14:20+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2126975189783359575",
+      "mai_reply_urls": [],
+      "images": {
+        "cover": "images/system-design-part-1/cover.webp",
+        "pages": [
+          "images/system-design-part-1/p01.webp",
+          "images/system-design-part-1/p02.webp",
+          "images/system-design-part-1/p03.webp",
+          "images/system-design-part-1/p04.webp",
+          "images/system-design-part-1/p05.webp"
+        ]
+      },
+      "translation": "translations/system-design-part-1.md"
+    },
+    {
+      "slug": "system-design-part-2",
+      "title_zh": "五页讲系统设计（第二部分）",
+      "title_en": "system design in 5 pages, part 2",
+      "part": 2,
+      "series": "五页讲系统设计",
+      "category": "后端与系统设计",
+      "summary_zh": "讲 API、实时通信、微服务、安全和监控。",
+      "topics": [
+        "谈 API",
+        "谈实时通信",
+        "谈微服务",
+        "谈安全",
+        "谈监控"
+      ],
+      "pages": 5,
+      "original_url": "https://x.com/vineerpasam/status/2126861105561800727",
+      "original_date": "2026-11-29T10:09:37+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2127727821674205215",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2127728005816758576"
+      ],
+      "images": {
+        "cover": "images/system-design-part-2/cover.webp",
+        "pages": [
+          "images/system-design-part-2/p01.webp",
+          "images/system-design-part-2/p02.webp",
+          "images/system-design-part-2/p03.webp",
+          "images/system-design-part-2/p04.webp",
+          "images/system-design-part-2/p05.webp"
+        ]
+      },
+      "translation": "translations/system-design-part-2.md"
+    },
+    {
+      "slug": "system-design-patterns",
+      "title_zh": "五页讲系统设计模式",
+      "title_en": "System design patterns in 5 pages",
+      "part": null,
+      "series": null,
+      "category": "后端与系统设计",
+      "summary_zh": "讲怎样识别信号，以及读取、写入和数据、高负载和故障时用什么系统设计模式。",
+      "topics": [
+        "识别信号",
+        "读取",
+        "写入和数据",
+        "高负载",
+        "故障"
+      ],
+      "pages": 5,
+      "original_url": "https://x.com/vineerpasam/status/2127650972847718612",
+      "original_date": "2026-12-01T14:28:16+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2127725233612472578",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2127725415448096900"
+      ],
+      "images": {
+        "cover": "images/system-design-patterns/cover.webp",
+        "pages": [
+          "images/system-design-patterns/p01.webp",
+          "images/system-design-patterns/p02.webp",
+          "images/system-design-patterns/p03.webp",
+          "images/system-design-patterns/p04.webp",
+          "images/system-design-patterns/p05.webp"
+        ]
+      },
+      "translation": "translations/system-design-patterns.md"
+    },
+    {
+      "slug": "rate-limiter",
+      "title_zh": "五页讲限流",
+      "title_en": "Designing a rate limiter",
+      "part": null,
+      "series": null,
+      "category": "网络与基础设施",
+      "summary_zh": "讲限流是什么、为什么需要它，以及窗口计数器、令牌桶与漏桶、跨多台服务器、响应与策略。",
+      "topics": [
+        "是什么，为什么需要它",
+        "窗口计数器",
+        "令牌桶与漏桶",
+        "跨多台服务器",
+        "响应与策略"
+      ],
+      "pages": 5,
+      "original_url": "https://x.com/vineerpasam/status/2127417844833108401",
+      "original_date": "2026-11-30T23:01:54+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2127743827771593193",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2127744212716368304"
+      ],
+      "images": {
+        "cover": "images/rate-limiter/cover.webp",
+        "pages": [
+          "images/rate-limiter/p01.webp",
+          "images/rate-limiter/p02.webp",
+          "images/rate-limiter/p03.webp",
+          "images/rate-limiter/p04.webp",
+          "images/rate-limiter/p05.webp"
+        ]
+      },
+      "translation": "translations/rate-limiter.md"
+    },
+    {
+      "slug": "docker",
+      "title_zh": "五页讲 Docker",
+      "title_en": "Docker in five pages",
+      "part": null,
+      "series": null,
+      "category": "网络与基础设施",
+      "summary_zh": "讲 Docker 为什么存在，以及 image、运行容器、网络与 Compose、交付到生产。",
+      "topics": [
+        "它为什么存在",
+        "image",
+        "运行容器",
+        "网络与 Compose",
+        "交付到生产"
+      ],
+      "pages": 5,
+      "original_url": "https://x.com/vineerpasam/status/2127307360804958616",
+      "original_date": "2026-11-30T15:42:52+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2127724393535357025",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2127724763351278032"
+      ],
+      "images": {
+        "cover": "images/docker/cover.webp",
+        "pages": [
+          "images/docker/p01.webp",
+          "images/docker/p02.webp",
+          "images/docker/p03.webp",
+          "images/docker/p04.webp",
+          "images/docker/p05.webp"
+        ]
+      },
+      "translation": "translations/docker.md"
+    },
+    {
+      "slug": "networking",
+      "title_zh": "五页讲网络",
+      "title_en": "Networking in five pages",
+      "part": null,
+      "series": null,
+      "category": "网络与基础设施",
+      "summary_zh": "讲互联网、DNS、TCP 和 UDP、HTTP、TLS 是怎么跑起来的。",
+      "topics": [
+        "互联网",
+        "DNS",
+        "TCP 和 UDP",
+        "HTTP",
+        "TLS"
+      ],
+      "pages": 5,
+      "original_url": "https://x.com/vineerpasam/status/2127268960601346115",
+      "original_date": "2026-11-30T13:10:17+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2127684860290695421",
+      "mai_reply_urls": [],
+      "images": {
+        "cover": "images/networking/cover.webp",
+        "pages": [
+          "images/networking/p01.webp",
+          "images/networking/p02.webp",
+          "images/networking/p03.webp",
+          "images/networking/p04.webp",
+          "images/networking/p05.webp"
+        ]
+      },
+      "translation": "translations/networking.md"
+    },
+    {
+      "slug": "harness-engineering",
+      "title_zh": "五页讲 Harness Engineering",
+      "title_en": "Harness Engineering in 5 pages",
+      "part": null,
+      "series": null,
+      "category": "AI 工程",
+      "summary_zh": "讲 harness 是什么，以及上下文、工具、反馈和长时间运行的 agent。",
+      "topics": [
+        "harness 是什么",
+        "上下文",
+        "工具",
+        "反馈",
+        "长时间运行的 agent"
+      ],
+      "pages": 5,
+      "original_url": "https://x.com/vineerpasam/status/2127110215455985751",
+      "original_date": "2026-11-30T02:39:29+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2127726333887484073",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2127726975741755699"
+      ],
+      "images": {
+        "cover": "images/harness-engineering/cover.webp",
+        "pages": [
+          "images/harness-engineering/p01.webp",
+          "images/harness-engineering/p02.webp",
+          "images/harness-engineering/p03.webp",
+          "images/harness-engineering/p04.webp",
+          "images/harness-engineering/p05.webp"
+        ]
+      },
+      "translation": "translations/harness-engineering.md"
+    },
+    {
+      "slug": "ai-engineering",
+      "title_zh": "五页讲 AI 工程",
+      "title_en": "AI Engineering in 5 pages",
+      "part": null,
+      "series": null,
+      "category": "AI 工程",
+      "summary_zh": "讲 LLM、RAG、智能体、评测、微调与推理。",
+      "topics": [
+        "谈 LLM",
+        "谈 RAG",
+        "谈智能体",
+        "谈评测",
+        "谈微调与推理"
+      ],
+      "pages": 5,
+      "original_url": "https://x.com/vineerpasam/status/2127010361530519958",
+      "original_date": "2026-11-29T20:02:42+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2127055630364250311",
+      "mai_reply_urls": [],
+      "images": {
+        "cover": "images/ai-engineering/cover.webp",
+        "pages": [
+          "images/ai-engineering/p01.webp",
+          "images/ai-engineering/p02.webp",
+          "images/ai-engineering/p03.webp",
+          "images/ai-engineering/p04.webp",
+          "images/ai-engineering/p05.webp"
+        ]
+      },
+      "translation": "translations/ai-engineering.md"
+    },
+    {
+      "slug": "neuroplasticity",
+      "title_zh": "五页讲神经可塑性",
+      "title_en": "Neuroplasticity in 5 pages",
+      "part": null,
+      "series": null,
+      "category": "其他",
+      "summary_zh": "讲神经可塑性是什么，突触和结构怎样改变，以及关键期、学习与恢复。",
+      "topics": [
+        "是什么",
+        "突触怎样改变",
+        "结构怎样改变",
+        "关键期",
+        "学习与恢复"
+      ],
+      "pages": 5,
+      "original_url": "https://x.com/vineerpasam/status/2127471409454813604",
+      "original_date": "2026-12-01T02:34:45+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2127728207046803671",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2127728354271117697"
+      ],
+      "images": {
+        "cover": "images/neuroplasticity/cover.webp",
+        "pages": [
+          "images/neuroplasticity/p01.webp",
+          "images/neuroplasticity/p02.webp",
+          "images/neuroplasticity/p03.webp",
+          "images/neuroplasticity/p04.webp",
+          "images/neuroplasticity/p05.webp"
+        ]
+      },
+      "translation": "translations/neuroplasticity.md"
+    }
+  ]
+}

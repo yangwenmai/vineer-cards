@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Vineer 图解中文</title>
+  <meta name="description" content="Vineer（@vineerpasam）「X in N pages」工程图解的中文版，版式与原卡一致。中文由 @MaiYangAI 翻译，并在 X 上引用原帖发布。">
+  <link rel="canonical" href="https://yangwenmai.github.io/vineer-pages-zh/">
+  <meta name="theme-color" content="#f4f1ec">
+  <meta property="og:site_name" content="Vineer 图解中文">
+  <meta property="og:title" content="Vineer 图解中文">
+  <meta property="og:description" content="Vineer（@vineerpasam）「X in N pages」工程图解的中文版，版式与原卡一致。中文由 @MaiYangAI 翻译。">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:url" content="https://yangwenmai.github.io/vineer-pages-zh/">
+  <meta property="og:image" content="https://yangwenmai.github.io/vineer-pages-zh/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="600">
+  <meta property="og:image:height" content="777">
+  <meta property="og:image:alt" content="十页讲后端工程（第 2 部分）">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Vineer 图解中文">
+  <meta name="twitter:description" content="Vineer（@vineerpasam）「X in N pages」工程图解的中文版，版式与原卡一致。中文由 @MaiYangAI 翻译。">
+  <meta name="twitter:image" content="https://yangwenmai.github.io/vineer-pages-zh/og.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/site.css">
+  <script>
+    (function () {
+      var t = "light";
+      try {
+        var s = localStorage.getItem("theme");
+        if (s === "light" || s === "dark") t = s;
+        else if (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches) t = "dark";
+      } catch (e) {}
+      document.documentElement.setAttribute("data-theme", t);
+      var m = document.querySelector('meta[name="theme-color"]');
+      if (m) m.setAttribute("content", t === "dark" ? "#13110f" : "#f4f1ec");
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#app">跳到内容</a>
+  <header class="top">
+    <div class="wrap bar">
+      <h1 class="brand"><a href="#/"><span class="mark" aria-hidden="true"></span>Vineer 图解中文</a></h1>
+      <button type="button" id="theme">
+        <span class="when-light">深色</span>
+        <span class="when-dark">浅色</span>
+      </button>
+    </div>
+  </header>
+  <main id="app" class="wrap">
+    <div id="home">
+      <p class="intro">这些是 <a href="https://x.com/vineerpasam" target="_blank" rel="noopener noreferrer">Vineer（@vineerpasam）</a>「X in N pages」工程图解的中文版，版式与原卡一致。中文由 <a href="https://x.com/MaiYangAI" target="_blank" rel="noopener noreferrer">@MaiYangAI</a> 翻译，并在 X 上引用原帖发布。</p>
+      <div id="stats" class="stats"></div>
+      <div class="toolbar">
+        <div id="filters" class="filters" role="group" aria-label="分类"></div>
+        <input id="q" class="search" type="search" placeholder="搜索标题、简介或主题" aria-label="搜索标题、简介或主题" autocomplete="off" autocapitalize="off" enterkeyhint="search">
+      </div>
+      <p id="result" class="result" aria-live="polite"></p>
+      <div id="catalog"></div>
+      <noscript><p class="error">需要开启 JavaScript，页面才能从 data.json 列出图解。</p></noscript>
+    </div>
+    <article id="set" hidden></article>
+  </main>
+  <footer class="foot">
+    <div class="wrap">
+      <p>原卡作者 <a href="https://x.com/vineerpasam" target="_blank" rel="noopener noreferrer">Vineer（@vineerpasam）</a>。中文版 <a href="https://x.com/MaiYangAI" target="_blank" rel="noopener noreferrer">@MaiYangAI</a>。</p>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lb" hidden>
+    <div id="lb-dialog" class="lb-dialog" role="dialog" aria-modal="true" aria-label="分页大图">
+      <div class="lb-bar">
+        <p class="lb-meta"><span id="lb-count" aria-live="polite"></span><span id="lb-topic"></span></p>
+        <div class="lb-tools">
+          <button type="button" id="lb-zoom-out" aria-label="缩小">−</button>
+          <button type="button" id="lb-zoom-in" aria-label="放大">+</button>
+          <button type="button" id="lb-close" aria-label="关闭">关闭</button>
+        </div>
+      </div>
+      <div id="lb-stage" class="lb-stage">
+        <button type="button" id="lb-prev" class="lb-prev" aria-label="上一页">‹</button>
+        <img id="lb-img" class="lb-img" alt="" draggable="false">
+        <button type="button" id="lb-next" class="lb-next" aria-label="下一页">›</button>
+      </div>
+    </div>
+  </div>
+  <script src="js/site.js" defer></script>
+</body>
+</html>
