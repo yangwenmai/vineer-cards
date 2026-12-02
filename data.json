@@ -677,6 +677,62 @@
         ]
       },
       "translation": "translations/ai-engineer-hiring.md"
+    },
+    {
+      "slug": "operating-systems-part-1",
+      "title_zh": "操作系统：它在做什么（1–2 / 10）",
+      "title_en": "Operating systems: what an OS does (pages 1–2 of 10)",
+      "part": 1,
+      "series": "操作系统",
+      "series_en": "Operating Systems",
+      "category": "后端与系统设计",
+      "category_en": "Backend & System Design",
+      "summary_zh": "操作系统是运行其他所有程序的程序，夹在应用和硬件中间，通过系统调用工作。用虚拟化、并发、持久性这三件简单的事来理解它；再讲进程、上下文切换，以及运行中、就绪、阻塞三种状态。这是十页里的前两页。",
+      "summary_en": "An operating system is the program that runs every other program, sitting between your apps and the hardware and working through system calls. Three easy pieces—virtualization, concurrency, and persistence—explain what it does; then come processes, context switches, and the running, ready, and blocked states. These are the first two pages of ten.",
+      "topics": [
+        "它是什么",
+        "三件简单的事",
+        "对你的代码意味着什么",
+        "操作系统如何保持控制",
+        "它在哪里",
+        "进程是什么",
+        "一个 CPU 如何跑多个进程",
+        "三种状态",
+        "创建进程",
+        "自己看一看"
+      ],
+      "topics_en": [
+        "What it is",
+        "The three easy pieces",
+        "Why it matters for your code",
+        "How the OS keeps control",
+        "Where it lives",
+        "What a process is",
+        "How one CPU runs many",
+        "The three states",
+        "Creating processes",
+        "See it yourself"
+      ],
+      "pages": 2,
+      "original_url": "https://x.com/vineerpasam/status/2128180825326014759",
+      "original_date": "2026-12-03T01:33:43+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2128190337718140950",
+      "mai_reply_urls": [],
+      "images": {
+        "cover": "images/operating-systems-part-1/cover.webp",
+        "pages": [
+          "images/operating-systems-part-1/p01.webp",
+          "images/operating-systems-part-1/p02.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/operating-systems-part-1/cover.webp",
+        "pages": [
+          "images-en/operating-systems-part-1/p01.webp",
+          "images-en/operating-systems-part-1/p02.webp"
+        ]
+      },
+      "translation": "translations/operating-systems-part-1.md"
     }
   ]
 }
