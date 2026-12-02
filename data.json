@@ -624,6 +624,59 @@
         ]
       },
       "translation": "translations/neuroplasticity.md"
+    },
+    {
+      "slug": "ai-engineer-hiring",
+      "title_zh": "OpenAI Codex 工程师谈 AI 工程师怎么被录用",
+      "title_en": "What gets AI engineers hired, and what gets them skipped",
+      "part": null,
+      "series": null,
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "一位 OpenAI Codex 团队工程师面试过数百名 AI 工程师。讲这份工作到底做什么、学位和证书、做什么项目、简历和面试怎么准备，以及顶尖工程师怎么工作。",
+      "summary_en": "An engineer on OpenAI's Codex team who has interviewed hundreds of AI engineers explains what the job really is, how much degrees and certificates matter, which projects to build, how to prepare your resume and interviews, and how top engineers work.",
+      "topics": [
+        "岗位是什么",
+        "学位和证书",
+        "做什么项目",
+        "简历写法",
+        "面试怎么准备",
+        "消除摩擦",
+        "智能体原生"
+      ],
+      "topics_en": [
+        "What the job is",
+        "Degrees and certificates",
+        "What to build",
+        "Resume",
+        "Interview prep",
+        "Removing friction",
+        "Agent-native"
+      ],
+      "pages": 4,
+      "original_url": "https://x.com/vineerpasam/status/2128015507068735562",
+      "original_date": "2026-12-02T14:36:48+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2128059674578866181",
+      "mai_reply_urls": [],
+      "images": {
+        "cover": "images/ai-engineer-hiring/cover.webp",
+        "pages": [
+          "images/ai-engineer-hiring/p01.webp",
+          "images/ai-engineer-hiring/p02.webp",
+          "images/ai-engineer-hiring/p03.webp",
+          "images/ai-engineer-hiring/p04.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/ai-engineer-hiring/cover.webp",
+        "pages": [
+          "images-en/ai-engineer-hiring/p01.webp",
+          "images-en/ai-engineer-hiring/p02.webp",
+          "images-en/ai-engineer-hiring/p03.webp",
+          "images-en/ai-engineer-hiring/p04.webp"
+        ]
+      },
+      "translation": "translations/ai-engineer-hiring.md"
     }
   ]
 }
