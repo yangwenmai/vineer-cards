@@ -733,6 +733,88 @@
         ]
       },
       "translation": "translations/operating-systems-part-1.md"
+    },
+    {
+      "slug": "12-words-build-software",
+      "title_zh": "改变你构建软件的 12 个词",
+      "title_en": "12 words that change how you build software",
+      "part": null,
+      "series": null,
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "十二个软件词汇，每个一页：从游戏手感（土狼时间、顿帧、冲击帧），到界面设计（感知延迟、乐观更新、优雅降级、渐进披露、信息气味），再到分布式系统与逻辑（活性、无死锁、线性一致性、空真）。每页先用一个示意图和一个生活里的例子讲清词的意思，再给一句核心想法。词表来自 @poteto。",
+      "summary_en": "Twelve software words, one page each: from game feel (coyote time, hitstop, impact frame), to interface design (perceived latency, optimistic UI, graceful degradation, progressive disclosure, information scent), to distributed systems and logic (liveness, deadlock freedom, linearizability, vacuously true). Each page pairs a small diagram with an everyday example, then closes on one core idea. The word list comes from @poteto.",
+      "topics": [
+        "Coyote Time（土狼时间）",
+        "Hitstop（顿帧）",
+        "Impact Frame（冲击帧）",
+        "Perceived Latency（感知延迟）",
+        "Optimistic UI（乐观更新）",
+        "Graceful Degradation（优雅降级）",
+        "Progressive Disclosure（渐进披露）",
+        "Information Scent（信息气味）",
+        "Liveness（活性）",
+        "Deadlock Freedom（无死锁）",
+        "Linearizability（线性一致性）",
+        "Vacuously True（空真）"
+      ],
+      "topics_en": [
+        "Coyote Time",
+        "Hitstop",
+        "Impact Frame",
+        "Perceived Latency",
+        "Optimistic UI",
+        "Graceful Degradation",
+        "Progressive Disclosure",
+        "Information Scent",
+        "Liveness",
+        "Deadlock Freedom",
+        "Linearizability",
+        "Vacuously True"
+      ],
+      "pages": 12,
+      "original_url": "https://x.com/vineerpasam/status/2128435023389081741",
+      "original_date": "2026-12-03T18:23:48+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2128446363155493362",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2128446523973464386",
+        "https://x.com/MaiYangAI/status/2128446621411377373"
+      ],
+      "images": {
+        "cover": "images/12-words-build-software/cover.webp",
+        "pages": [
+          "images/12-words-build-software/p01.webp",
+          "images/12-words-build-software/p02.webp",
+          "images/12-words-build-software/p03.webp",
+          "images/12-words-build-software/p04.webp",
+          "images/12-words-build-software/p05.webp",
+          "images/12-words-build-software/p06.webp",
+          "images/12-words-build-software/p07.webp",
+          "images/12-words-build-software/p08.webp",
+          "images/12-words-build-software/p09.webp",
+          "images/12-words-build-software/p10.webp",
+          "images/12-words-build-software/p11.webp",
+          "images/12-words-build-software/p12.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/12-words-build-software/cover.webp",
+        "pages": [
+          "images-en/12-words-build-software/p01.webp",
+          "images-en/12-words-build-software/p02.webp",
+          "images-en/12-words-build-software/p03.webp",
+          "images-en/12-words-build-software/p04.webp",
+          "images-en/12-words-build-software/p05.webp",
+          "images-en/12-words-build-software/p06.webp",
+          "images-en/12-words-build-software/p07.webp",
+          "images-en/12-words-build-software/p08.webp",
+          "images-en/12-words-build-software/p09.webp",
+          "images-en/12-words-build-software/p10.webp",
+          "images-en/12-words-build-software/p11.webp",
+          "images-en/12-words-build-software/p12.webp"
+        ]
+      },
+      "translation": "translations/12-words-build-software.md"
     }
   ]
 }
