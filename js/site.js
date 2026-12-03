@@ -1192,6 +1192,8 @@ function applyChrome() {
   const enBtn = document.getElementById("lang-en");
   if (zhBtn) zhBtn.setAttribute("aria-pressed", lang === "zh" ? "true" : "false");
   if (enBtn) enBtn.setAttribute("aria-pressed", lang === "en" ? "true" : "false");
+  const github = document.getElementById("github");
+  if (github) github.title = lang === "zh" ? "源代码" : "GitHub";
   lbClose.textContent = t("close");
   lbZoomIn.setAttribute("aria-label", t("zoomIn"));
   lbZoomOut.setAttribute("aria-label", t("zoomOut"));
