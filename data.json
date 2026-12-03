@@ -815,6 +815,88 @@
         ]
       },
       "translation": "translations/12-words-build-software.md"
+    },
+    {
+      "slug": "ai-slop-production-words",
+      "title_zh": "把 AI slop 变成生产代码的那些词",
+      "title_en": "The words that turn AI slop into production code",
+      "part": null,
+      "series": null,
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "十二个把 AI slop 变成生产代码的词，每个一页。上半页对比笨提示和聪明提示，下半页讲这个词是什么、核心想法，以及你在生活里哪里遇到过它。",
+      "summary_en": "Twelve words that turn AI slop into production code, one page each. The top half contrasts a dumb prompt with a smart one; the bottom half says what the word means, gives the core idea, and points to a place you've already met it.",
+      "topics": [
+        "Idempotent（幂等）",
+        "Invariant（不变量）",
+        "Tracer Bullet（曳光弹）",
+        "Deep Module（深模块）",
+        "Seam（接缝）",
+        "Guard Clause（卫语句）",
+        "Blast Radius（爆炸半径）",
+        "Feature Flag（功能开关）",
+        "Backoff with Jitter（带抖动的退避）",
+        "Golden Test（黄金测试）",
+        "Single Source of Truth（单一事实来源）",
+        "Property-Based Test（基于属性的测试）"
+      ],
+      "topics_en": [
+        "Idempotent",
+        "Invariant",
+        "Tracer Bullet",
+        "Deep Module",
+        "Seam",
+        "Guard Clause",
+        "Blast Radius",
+        "Feature Flag",
+        "Backoff with Jitter",
+        "Golden Test",
+        "Single Source of Truth",
+        "Property-Based Test"
+      ],
+      "pages": 12,
+      "original_url": "https://x.com/vineerpasam/status/2128536866387636702",
+      "original_date": "2026-12-04T01:08:29+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2128553449365332286",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2128553607855247729",
+        "https://x.com/MaiYangAI/status/2128553737434390702"
+      ],
+      "images": {
+        "cover": "images/ai-slop-production-words/cover.webp",
+        "pages": [
+          "images/ai-slop-production-words/p01.webp",
+          "images/ai-slop-production-words/p02.webp",
+          "images/ai-slop-production-words/p03.webp",
+          "images/ai-slop-production-words/p04.webp",
+          "images/ai-slop-production-words/p05.webp",
+          "images/ai-slop-production-words/p06.webp",
+          "images/ai-slop-production-words/p07.webp",
+          "images/ai-slop-production-words/p08.webp",
+          "images/ai-slop-production-words/p09.webp",
+          "images/ai-slop-production-words/p10.webp",
+          "images/ai-slop-production-words/p11.webp",
+          "images/ai-slop-production-words/p12.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/ai-slop-production-words/cover.webp",
+        "pages": [
+          "images-en/ai-slop-production-words/p01.webp",
+          "images-en/ai-slop-production-words/p02.webp",
+          "images-en/ai-slop-production-words/p03.webp",
+          "images-en/ai-slop-production-words/p04.webp",
+          "images-en/ai-slop-production-words/p05.webp",
+          "images-en/ai-slop-production-words/p06.webp",
+          "images-en/ai-slop-production-words/p07.webp",
+          "images-en/ai-slop-production-words/p08.webp",
+          "images-en/ai-slop-production-words/p09.webp",
+          "images-en/ai-slop-production-words/p10.webp",
+          "images-en/ai-slop-production-words/p11.webp",
+          "images-en/ai-slop-production-words/p12.webp"
+        ]
+      },
+      "translation": "translations/ai-slop-production-words.md"
     }
   ]
 }
