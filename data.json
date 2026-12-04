@@ -1081,6 +1081,88 @@
         ]
       },
       "translation": "translations/ugly-ui-words.md"
+    },
+    {
+      "slug": "product-words-features",
+      "title_zh": "让 AI 做出人们真正会用的功能的那些产品词",
+      "title_en": "The product words that make AI build features people actually use",
+      "part": null,
+      "series": null,
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "十二个让 AI 做出人们真正会用的功能的产品词，每个一页。上半页对比笨提示和聪明提示，下半页讲这个词是什么、核心想法，以及你在生活里哪里遇到过它。",
+      "summary_en": "Twelve product words that make AI build features people actually use, one page each. The top half contrasts a dumb prompt with a smart one; the bottom half says what the word means, gives the core idea, and points to a place you've already met it.",
+      "topics": [
+        "Aha Moment（顿悟时刻）",
+        "Activation（激活）",
+        "Friction（摩擦）",
+        "Jobs to Be Done（待办任务）",
+        "User Story（用户故事）",
+        "Acceptance Criteria（验收标准）",
+        "MVP（最小可行产品）",
+        "Core Loop（核心循环）",
+        "North Star Metric（北极星指标）",
+        "Retention（留存）",
+        "Feature Creep（功能蔓延）",
+        "Fake Door Test（假门测试）"
+      ],
+      "topics_en": [
+        "Aha Moment",
+        "Activation",
+        "Friction",
+        "Jobs to Be Done",
+        "User Story",
+        "Acceptance Criteria",
+        "MVP",
+        "Core Loop",
+        "North Star Metric",
+        "Retention",
+        "Feature Creep",
+        "Fake Door Test"
+      ],
+      "pages": 12,
+      "original_url": "https://x.com/vineerpasam/status/2128919424581431538",
+      "original_date": "2026-12-05T02:28:38+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2128930597116785041",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2128930874163085409",
+        "https://x.com/MaiYangAI/status/2128930988113690658"
+      ],
+      "images": {
+        "cover": "images/product-words-features/cover.webp",
+        "pages": [
+          "images/product-words-features/p01.webp",
+          "images/product-words-features/p02.webp",
+          "images/product-words-features/p03.webp",
+          "images/product-words-features/p04.webp",
+          "images/product-words-features/p05.webp",
+          "images/product-words-features/p06.webp",
+          "images/product-words-features/p07.webp",
+          "images/product-words-features/p08.webp",
+          "images/product-words-features/p09.webp",
+          "images/product-words-features/p10.webp",
+          "images/product-words-features/p11.webp",
+          "images/product-words-features/p12.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/product-words-features/cover.webp",
+        "pages": [
+          "images-en/product-words-features/p01.webp",
+          "images-en/product-words-features/p02.webp",
+          "images-en/product-words-features/p03.webp",
+          "images-en/product-words-features/p04.webp",
+          "images-en/product-words-features/p05.webp",
+          "images-en/product-words-features/p06.webp",
+          "images-en/product-words-features/p07.webp",
+          "images-en/product-words-features/p08.webp",
+          "images-en/product-words-features/p09.webp",
+          "images-en/product-words-features/p10.webp",
+          "images-en/product-words-features/p11.webp",
+          "images-en/product-words-features/p12.webp"
+        ]
+      },
+      "translation": "translations/product-words-features.md"
     }
   ]
 }
