@@ -954,6 +954,51 @@
         ]
       },
       "translation": "translations/psychology-tricks-apps-hooked.md"
+    },
+    {
+      "slug": "ranked-ai-agents-reliable",
+      "title_zh": "让 AI agent 可靠的各种方法排行",
+      "title_en": "I ranked every way to make AI agents reliable",
+      "part": null,
+      "series": null,
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "一张 tier list，把让 AI agent 可靠的做法分成 S 到 D 五档，每档三条：S 档是让它自己跑测试、任务小而明确、用真实样例做评测；D 档是写“你是资深工程师”、只换更大的模型、再加更多 agent。",
+      "summary_en": "A single tier list ranking ways to make AI agents reliable, from S to D with three items each. S tier: let the agent run the tests itself, keep tasks small and scoped, run evals on real examples. D tier: telling it \"you are a senior engineer\", just using a bigger model, adding more agents.",
+      "topics": [
+        "Tier list（分级排行）",
+        "Evals（评测）",
+        "Sandbox（沙箱）与最小权限",
+        "Human approval（人工批准）",
+        "Retries with backoff（带退避的重试）",
+        "AGENTS.md（规则文件）"
+      ],
+      "topics_en": [
+        "Tier list",
+        "Evals",
+        "Sandbox and least privilege",
+        "Human approval",
+        "Retries with backoff",
+        "AGENTS.md"
+      ],
+      "pages": 1,
+      "original_url": "https://x.com/vineerpasam/status/2128710673060561081",
+      "original_date": "2026-12-04T12:39:08+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2128750779737800951",
+      "mai_reply_urls": [],
+      "images": {
+        "cover": "images/ranked-ai-agents-reliable/cover.webp",
+        "pages": [
+          "images/ranked-ai-agents-reliable/p01.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/ranked-ai-agents-reliable/cover.webp",
+        "pages": [
+          "images-en/ranked-ai-agents-reliable/p01.webp"
+        ]
+      },
+      "translation": "translations/ranked-ai-agents-reliable.md"
     }
   ]
 }
