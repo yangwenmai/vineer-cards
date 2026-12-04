@@ -999,6 +999,88 @@
         ]
       },
       "translation": "translations/ranked-ai-agents-reliable.md"
+    },
+    {
+      "slug": "ugly-ui-words",
+      "title_zh": "拦住 AI 做出难看 UI 的那些词",
+      "title_en": "The words that stop AI from building ugly UIs",
+      "part": null,
+      "series": null,
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "十二个拦住 AI 做出难看 UI 的词，每个一页。上半页对比笨提示和聪明提示，下半页讲这个词是什么、核心想法，以及你在生活里哪里遇到过它。",
+      "summary_en": "Twelve words that stop AI from building ugly UIs, one page each. The top half contrasts a dumb prompt with a smart one; the bottom half says what the word means, gives the core idea, and points to a place you've already met it.",
+      "topics": [
+        "Visual Hierarchy（视觉层次）",
+        "Whitespace（留白）",
+        "8-Point Grid（8 点网格）",
+        "Type Scale（字号阶梯）",
+        "One Accent Colour（单一强调色）",
+        "Contrast Ratio（对比度）",
+        "Optical Alignment（视觉对齐）",
+        "Empty State（空状态）",
+        "Skeleton Screen（骨架屏）",
+        "Micro-interaction（微交互）",
+        "Affordance（示能）",
+        "Restraint（克制）"
+      ],
+      "topics_en": [
+        "Visual Hierarchy",
+        "Whitespace",
+        "8-Point Grid",
+        "Type Scale",
+        "One Accent Colour",
+        "Contrast Ratio",
+        "Optical Alignment",
+        "Empty State",
+        "Skeleton Screen",
+        "Micro-interaction",
+        "Affordance",
+        "Restraint"
+      ],
+      "pages": 12,
+      "original_url": "https://x.com/vineerpasam/status/2128862314304823655",
+      "original_date": "2026-12-04T22:41:42+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2128869196020998214",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2128869577274597687",
+        "https://x.com/MaiYangAI/status/2128869780983792102"
+      ],
+      "images": {
+        "cover": "images/ugly-ui-words/cover.webp",
+        "pages": [
+          "images/ugly-ui-words/p01.webp",
+          "images/ugly-ui-words/p02.webp",
+          "images/ugly-ui-words/p03.webp",
+          "images/ugly-ui-words/p04.webp",
+          "images/ugly-ui-words/p05.webp",
+          "images/ugly-ui-words/p06.webp",
+          "images/ugly-ui-words/p07.webp",
+          "images/ugly-ui-words/p08.webp",
+          "images/ugly-ui-words/p09.webp",
+          "images/ugly-ui-words/p10.webp",
+          "images/ugly-ui-words/p11.webp",
+          "images/ugly-ui-words/p12.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/ugly-ui-words/cover.webp",
+        "pages": [
+          "images-en/ugly-ui-words/p01.webp",
+          "images-en/ugly-ui-words/p02.webp",
+          "images-en/ugly-ui-words/p03.webp",
+          "images-en/ugly-ui-words/p04.webp",
+          "images-en/ugly-ui-words/p05.webp",
+          "images-en/ugly-ui-words/p06.webp",
+          "images-en/ugly-ui-words/p07.webp",
+          "images-en/ugly-ui-words/p08.webp",
+          "images-en/ugly-ui-words/p09.webp",
+          "images-en/ugly-ui-words/p10.webp",
+          "images-en/ugly-ui-words/p11.webp",
+          "images-en/ugly-ui-words/p12.webp"
+        ]
+      },
+      "translation": "translations/ugly-ui-words.md"
     }
   ]
 }
