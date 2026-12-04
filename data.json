@@ -897,6 +897,63 @@
         ]
       },
       "translation": "translations/ai-slop-production-words.md"
+    },
+    {
+      "slug": "psychology-tricks-apps-hooked",
+      "title_zh": "应用让聪明人上瘾的心理学套路",
+      "title_en": "Psychology tricks apps use to keep smart people hooked",
+      "part": null,
+      "series": null,
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "六个应用用来留住人的心理学效应，每个一页。上半页用两部手机界面对比用和不用这一招的差别，下半页讲这个效应是什么、核心想法，以及你在哪里见过它。",
+      "summary_en": "Six psychology effects apps use to keep people coming back, one page each. The top half compares two phone screens, without and with the trick; the bottom half says what the effect is, gives the core idea, and points to where you've already met it.",
+      "topics": [
+        "Variable reward（可变奖励）",
+        "Loss aversion（损失厌恶）",
+        "Endowed progress（禀赋进度效应）",
+        "Zeigarnik effect（蔡格尼克效应）",
+        "Default effect（默认效应）",
+        "Peak-end rule（峰终定律）"
+      ],
+      "topics_en": [
+        "Variable reward",
+        "Loss aversion",
+        "Endowed progress",
+        "Zeigarnik effect",
+        "Default effect",
+        "Peak-end rule"
+      ],
+      "pages": 6,
+      "original_url": "https://x.com/vineerpasam/status/2128737221075468409",
+      "original_date": "2026-12-04T14:24:38+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2128747789438136488",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2128747954966249528"
+      ],
+      "images": {
+        "cover": "images/psychology-tricks-apps-hooked/cover.webp",
+        "pages": [
+          "images/psychology-tricks-apps-hooked/p01.webp",
+          "images/psychology-tricks-apps-hooked/p02.webp",
+          "images/psychology-tricks-apps-hooked/p03.webp",
+          "images/psychology-tricks-apps-hooked/p04.webp",
+          "images/psychology-tricks-apps-hooked/p05.webp",
+          "images/psychology-tricks-apps-hooked/p06.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/psychology-tricks-apps-hooked/cover.webp",
+        "pages": [
+          "images-en/psychology-tricks-apps-hooked/p01.webp",
+          "images-en/psychology-tricks-apps-hooked/p02.webp",
+          "images-en/psychology-tricks-apps-hooked/p03.webp",
+          "images-en/psychology-tricks-apps-hooked/p04.webp",
+          "images-en/psychology-tricks-apps-hooked/p05.webp",
+          "images-en/psychology-tricks-apps-hooked/p06.webp"
+        ]
+      },
+      "translation": "translations/psychology-tricks-apps-hooked.md"
     }
   ]
 }
