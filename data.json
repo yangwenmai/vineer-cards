@@ -1163,6 +1163,63 @@
         ]
       },
       "translation": "translations/product-words-features.md"
+    },
+    {
+      "slug": "why-fixes-make-things-worse",
+      "title_zh": "为什么你的修复总是让事情变得更糟",
+      "title_en": "Why your fixes keep making things worse",
+      "part": null,
+      "series": null,
+      "category": "后端与系统设计",
+      "category_en": "Backend & System Design",
+      "summary_zh": "六页讲修复为何会把事情搞得更糟。上半页是示意图，下半页讲这个词是什么、核心想法，以及你在生活里哪里遇到过它：亚稳态故障、利特尔法则、延迟、饮鸩止渴、古德哈特定律、高尔定律。",
+      "summary_en": "Six pages on why your fixes keep making things worse. The top half is a diagram; the bottom half says what the word means, gives the core idea, and points to a place you've already met it: Metastable Failure, Little's Law, Delay, Fixes That Fail, Goodhart's Law, and Gall's Law.",
+      "topics": [
+        "Metastable Failure（亚稳态故障）",
+        "Little's Law（利特尔法则）",
+        "Delay（延迟）",
+        "Fixes That Fail（饮鸩止渴）",
+        "Goodhart's Law（古德哈特定律）",
+        "Gall's Law（高尔定律）"
+      ],
+      "topics_en": [
+        "Metastable Failure",
+        "Little's Law",
+        "Delay",
+        "Fixes That Fail",
+        "Goodhart's Law",
+        "Gall's Law"
+      ],
+      "pages": 6,
+      "original_url": "https://x.com/vineerpasam/status/2129121306822226099",
+      "original_date": "2026-12-05T15:50:51+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2129126364913778931",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2129126637765886162"
+      ],
+      "images": {
+        "cover": "images/why-fixes-make-things-worse/cover.webp",
+        "pages": [
+          "images/why-fixes-make-things-worse/p01.webp",
+          "images/why-fixes-make-things-worse/p02.webp",
+          "images/why-fixes-make-things-worse/p03.webp",
+          "images/why-fixes-make-things-worse/p04.webp",
+          "images/why-fixes-make-things-worse/p05.webp",
+          "images/why-fixes-make-things-worse/p06.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/why-fixes-make-things-worse/cover.webp",
+        "pages": [
+          "images-en/why-fixes-make-things-worse/p01.webp",
+          "images-en/why-fixes-make-things-worse/p02.webp",
+          "images-en/why-fixes-make-things-worse/p03.webp",
+          "images-en/why-fixes-make-things-worse/p04.webp",
+          "images-en/why-fixes-make-things-worse/p05.webp",
+          "images-en/why-fixes-make-things-worse/p06.webp"
+        ]
+      },
+      "translation": "translations/why-fixes-make-things-worse.md"
     }
   ]
 }
