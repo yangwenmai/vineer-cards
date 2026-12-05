@@ -1220,6 +1220,63 @@
         ]
       },
       "translation": "translations/why-fixes-make-things-worse.md"
+    },
+    {
+      "slug": "statistics-ideas-dangerously-smart",
+      "title_zh": "让你聪明得有点危险的那些统计想法",
+      "title_en": "The statistics ideas that make you dangerously smart",
+      "part": null,
+      "series": null,
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "六页讲会让人看问题更锋利的统计想法。上半页是示意图，下半页讲这个词是什么、它为何能骗过你、核心想法，以及怎么用：友谊悖论、辛普森悖论、伯克森悖论、基率忽视、均值回归、小数定律。",
+      "summary_en": "Six pages of statistical ideas that make you dangerously sharp. The top half is a diagram; the bottom half says what the word means, why it fools you, gives the core idea, and how to use it: The Friendship Paradox, Simpson's Paradox, Berkson's Paradox, Base-Rate Neglect, Regression to the Mean, and The Law of Small Numbers.",
+      "topics": [
+        "The Friendship Paradox（友谊悖论）",
+        "Simpson's Paradox（辛普森悖论）",
+        "Berkson's Paradox（伯克森悖论）",
+        "Base-Rate Neglect（基率忽视）",
+        "Regression to the Mean（均值回归）",
+        "The Law of Small Numbers（小数定律）"
+      ],
+      "topics_en": [
+        "The Friendship Paradox",
+        "Simpson's Paradox",
+        "Berkson's Paradox",
+        "Base-Rate Neglect",
+        "Regression to the Mean",
+        "The Law of Small Numbers"
+      ],
+      "pages": 6,
+      "original_url": "https://x.com/vineerpasam/status/2129232016818528405",
+      "original_date": "2026-12-05T23:10:46+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2129246707527700966",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2129247326544048473"
+      ],
+      "images": {
+        "cover": "images/statistics-ideas-dangerously-smart/cover.webp",
+        "pages": [
+          "images/statistics-ideas-dangerously-smart/p01.webp",
+          "images/statistics-ideas-dangerously-smart/p02.webp",
+          "images/statistics-ideas-dangerously-smart/p03.webp",
+          "images/statistics-ideas-dangerously-smart/p04.webp",
+          "images/statistics-ideas-dangerously-smart/p05.webp",
+          "images/statistics-ideas-dangerously-smart/p06.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/statistics-ideas-dangerously-smart/cover.webp",
+        "pages": [
+          "images-en/statistics-ideas-dangerously-smart/p01.webp",
+          "images-en/statistics-ideas-dangerously-smart/p02.webp",
+          "images-en/statistics-ideas-dangerously-smart/p03.webp",
+          "images-en/statistics-ideas-dangerously-smart/p04.webp",
+          "images-en/statistics-ideas-dangerously-smart/p05.webp",
+          "images-en/statistics-ideas-dangerously-smart/p06.webp"
+        ]
+      },
+      "translation": "translations/statistics-ideas-dangerously-smart.md"
     }
   ]
 }
