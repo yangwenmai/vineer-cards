@@ -1391,6 +1391,63 @@
         ]
       },
       "translation": "translations/decision-making-ideas-dangerously-clear-headed.md"
+    },
+    {
+      "slug": "ontology-ai-agents",
+      "title_zh": "刚读到 ontology，它改变了我对 AI agent 的看法",
+      "title_en": "I just read about ontology and it changed how I think about AI agents",
+      "part": null,
+      "series": null,
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "六页讲 ontology 如何改变对 AI agent 的看法。上半页是示意图，下半页讲这个词是什么、核心想法，以及你也遇到过的例子：本体、事物不是字符串、三元组、实体解析、开放世界假设、动作类型。",
+      "summary_en": "Six pages on how ontology changes the way we think about AI agents. The top half is a diagram; the bottom half says what the word means, gives the core idea, and an everyday example you've already met: Ontology, Things Not Strings, Triple, Entity Resolution, Open World Assumption, and Action Type.",
+      "topics": [
+        "Ontology（本体）",
+        "Things, Not Strings（事物，不是字符串）",
+        "Triple（三元组）",
+        "Entity Resolution（实体解析）",
+        "Open World Assumption（开放世界假设）",
+        "Action Type（动作类型）"
+      ],
+      "topics_en": [
+        "Ontology",
+        "Things, Not Strings",
+        "Triple",
+        "Entity Resolution",
+        "Open World Assumption",
+        "Action Type"
+      ],
+      "pages": 6,
+      "original_url": "https://x.com/vineerpasam/status/2129566894541902049",
+      "original_date": "2026-12-06T21:21:27+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2129581393231687810",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2129581812271972767"
+      ],
+      "images": {
+        "cover": "images/ontology-ai-agents/cover.webp",
+        "pages": [
+          "images/ontology-ai-agents/p01.webp",
+          "images/ontology-ai-agents/p02.webp",
+          "images/ontology-ai-agents/p03.webp",
+          "images/ontology-ai-agents/p04.webp",
+          "images/ontology-ai-agents/p05.webp",
+          "images/ontology-ai-agents/p06.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/ontology-ai-agents/cover.webp",
+        "pages": [
+          "images-en/ontology-ai-agents/p01.webp",
+          "images-en/ontology-ai-agents/p02.webp",
+          "images-en/ontology-ai-agents/p03.webp",
+          "images-en/ontology-ai-agents/p04.webp",
+          "images-en/ontology-ai-agents/p05.webp",
+          "images-en/ontology-ai-agents/p06.webp"
+        ]
+      },
+      "translation": "translations/ontology-ai-agents.md"
     }
   ]
 }
