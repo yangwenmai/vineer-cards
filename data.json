@@ -1334,6 +1334,63 @@
         ]
       },
       "translation": "translations/agents-full-workday.md"
+    },
+    {
+      "slug": "decision-making-ideas-dangerously-clear-headed",
+      "title_zh": "让你清醒得有点危险的那些决策想法",
+      "title_en": "The decision making ideas that make you dangerously clear-headed",
+      "part": null,
+      "series": null,
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "六页讲会让人决策更清醒的想法。上半页是示意图，下半页讲这个词是什么、核心想法，以及怎么用：合取谬误、规划谬误、事前验尸、麦克纳马拉谬误、路灯效应、布兰多利尼定律。",
+      "summary_en": "Six pages of decision-making ideas that make you dangerously clear-headed. The top half is a diagram; the bottom half says what the word means, gives the core idea, and how to use it: The Conjunction Fallacy, The Planning Fallacy, The Premortem, The McNamara Fallacy, The Streetlight Effect, and Brandolini's Law.",
+      "topics": [
+        "The Conjunction Fallacy（合取谬误）",
+        "The Planning Fallacy（规划谬误）",
+        "The Premortem（事前验尸）",
+        "The McNamara Fallacy（麦克纳马拉谬误）",
+        "The Streetlight Effect（路灯效应）",
+        "Brandolini's Law（布兰多利尼定律）"
+      ],
+      "topics_en": [
+        "The Conjunction Fallacy",
+        "The Planning Fallacy",
+        "The Premortem",
+        "The McNamara Fallacy",
+        "The Streetlight Effect",
+        "Brandolini's Law"
+      ],
+      "pages": 6,
+      "original_url": "https://x.com/vineerpasam/status/2129504954008367226",
+      "original_date": "2026-12-06T17:15:19+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2129520049954120144",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2129520310684680593"
+      ],
+      "images": {
+        "cover": "images/decision-making-ideas-dangerously-clear-headed/cover.webp",
+        "pages": [
+          "images/decision-making-ideas-dangerously-clear-headed/p01.webp",
+          "images/decision-making-ideas-dangerously-clear-headed/p02.webp",
+          "images/decision-making-ideas-dangerously-clear-headed/p03.webp",
+          "images/decision-making-ideas-dangerously-clear-headed/p04.webp",
+          "images/decision-making-ideas-dangerously-clear-headed/p05.webp",
+          "images/decision-making-ideas-dangerously-clear-headed/p06.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/decision-making-ideas-dangerously-clear-headed/cover.webp",
+        "pages": [
+          "images-en/decision-making-ideas-dangerously-clear-headed/p01.webp",
+          "images-en/decision-making-ideas-dangerously-clear-headed/p02.webp",
+          "images-en/decision-making-ideas-dangerously-clear-headed/p03.webp",
+          "images-en/decision-making-ideas-dangerously-clear-headed/p04.webp",
+          "images-en/decision-making-ideas-dangerously-clear-headed/p05.webp",
+          "images-en/decision-making-ideas-dangerously-clear-headed/p06.webp"
+        ]
+      },
+      "translation": "translations/decision-making-ideas-dangerously-clear-headed.md"
     }
   ]
 }
