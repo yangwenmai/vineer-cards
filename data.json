@@ -1277,6 +1277,63 @@
         ]
       },
       "translation": "translations/statistics-ideas-dangerously-smart.md"
+    },
+    {
+      "slug": "agents-full-workday",
+      "title_zh": "研究人员让 AI agent 在假公司里无人监督地工作了一整天",
+      "title_en": "Researchers gave AI agents a full workday at a fake company",
+      "part": null,
+      "series": null,
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "研究人员建了 56 家假公司，让 AI 当一整天无人监督的公司助理。六页讲谁做完了这一天、为什么会做对步骤却做不完整天、没人交代的巡查、做到一半就停，以及迟到的跟进。",
+      "summary_en": "Researchers built 56 fake companies and let an AI work a full unsupervised day as the company assistant. Six pages cover who finished the day, why models get steps right but rarely finish full days, work nobody asked for, stopping halfway, and the late follow-up.",
+      "topics": [
+        "这场测试",
+        "谁做完了这一天",
+        "擅长任务，不擅长把一天做完",
+        "没人交代的那份工作",
+        "做到一半就停了",
+        "迟到的跟进"
+      ],
+      "topics_en": [
+        "The Test",
+        "Who Finished the Day",
+        "Good at Tasks, Bad at Days",
+        "The Work Nobody Asked For",
+        "Stopped Halfway",
+        "The Late Follow-Up"
+      ],
+      "pages": 6,
+      "original_url": "https://x.com/vineerpasam/status/2129441826595799111",
+      "original_date": "2026-12-06T13:04:29+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2129460429839605988",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2129460759013032420"
+      ],
+      "images": {
+        "cover": "images/agents-full-workday/cover.webp",
+        "pages": [
+          "images/agents-full-workday/p01.webp",
+          "images/agents-full-workday/p02.webp",
+          "images/agents-full-workday/p03.webp",
+          "images/agents-full-workday/p04.webp",
+          "images/agents-full-workday/p05.webp",
+          "images/agents-full-workday/p06.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/agents-full-workday/cover.webp",
+        "pages": [
+          "images-en/agents-full-workday/p01.webp",
+          "images-en/agents-full-workday/p02.webp",
+          "images-en/agents-full-workday/p03.webp",
+          "images-en/agents-full-workday/p04.webp",
+          "images-en/agents-full-workday/p05.webp",
+          "images-en/agents-full-workday/p06.webp"
+        ]
+      },
+      "translation": "translations/agents-full-workday.md"
     }
   ]
 }
