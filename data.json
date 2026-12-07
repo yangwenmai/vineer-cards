@@ -1448,6 +1448,63 @@
         ]
       },
       "translation": "translations/ontology-ai-agents.md"
+    },
+    {
+      "slug": "inference-engineering",
+      "title_zh": "关于 Inference Engineering，你需要知道的一切",
+      "title_en": "Everything you need to know about Inference Engineering",
+      "part": null,
+      "series": null,
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "六页讲大模型推理服务背后的六个关键技巧。每页上半是概念和对比示意图，下半是核心想法和怎么用：连续批处理、前缀缓存、KV 缓存、分页注意力（PagedAttention）、分离式服务、投机解码。",
+      "summary_en": "Six pages on the tricks that make LLM inference servers fast. Each page explains one idea with a before/after diagram, the core idea, and how to use it: Continuous Batching, Prefix Caching, the KV Cache, PagedAttention, Disaggregated Serving, and Speculative Decoding.",
+      "topics": [
+        "Continuous Batching（连续批处理）",
+        "Prefix Caching（前缀缓存）",
+        "The KV Cache（KV 缓存）",
+        "PagedAttention（分页注意力）",
+        "Disaggregated Serving（分离式服务）",
+        "Speculative Decoding（投机解码）"
+      ],
+      "topics_en": [
+        "Continuous Batching",
+        "Prefix Caching",
+        "The KV Cache",
+        "PagedAttention",
+        "Disaggregated Serving",
+        "Speculative Decoding"
+      ],
+      "pages": 6,
+      "original_url": "https://x.com/vineerpasam/status/2129770243958690226",
+      "original_date": "2026-12-07T10:49:30+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2129774751296168266",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2129774880673677624"
+      ],
+      "images": {
+        "cover": "images/inference-engineering/cover.webp",
+        "pages": [
+          "images/inference-engineering/p01.webp",
+          "images/inference-engineering/p02.webp",
+          "images/inference-engineering/p03.webp",
+          "images/inference-engineering/p04.webp",
+          "images/inference-engineering/p05.webp",
+          "images/inference-engineering/p06.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/inference-engineering/cover.webp",
+        "pages": [
+          "images-en/inference-engineering/p01.webp",
+          "images-en/inference-engineering/p02.webp",
+          "images-en/inference-engineering/p03.webp",
+          "images-en/inference-engineering/p04.webp",
+          "images-en/inference-engineering/p05.webp",
+          "images-en/inference-engineering/p06.webp"
+        ]
+      },
+      "translation": "translations/inference-engineering.md"
     }
   ]
 }
