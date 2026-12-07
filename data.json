@@ -1505,6 +1505,63 @@
         ]
       },
       "translation": "translations/inference-engineering.md"
+    },
+    {
+      "slug": "pattern-recognition",
+      "title_zh": "强烈建议学学模式识别",
+      "title_en": "I highly recommend learning pattern recognition",
+      "part": null,
+      "series": null,
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "六页讲模式识别背后的六个想法。每页上半是示意图，下半是核心想法和怎么用：组块、整体感、先识别再核对、交错练习、何时相信直觉、噪声中的模式。",
+      "summary_en": "Six pages on the ideas behind pattern recognition. Each page pairs a diagram with the core idea and how to use it: Chunking, The Gist, Recognise Then Check, Mixing, When to Trust Your Gut, and Patterns in Noise.",
+      "topics": [
+        "Chunking（组块）",
+        "The Gist（整体感）",
+        "Recognise, Then Check（先识别，再核对）",
+        "Mixing（交错练习）",
+        "When to Trust Your Gut（何时相信直觉）",
+        "Patterns in Noise（噪声中的模式）"
+      ],
+      "topics_en": [
+        "Chunking",
+        "The Gist",
+        "Recognise, Then Check",
+        "Mixing",
+        "When to Trust Your Gut",
+        "Patterns in Noise"
+      ],
+      "pages": 6,
+      "original_url": "https://x.com/vineerpasam/status/2129937309122588774",
+      "original_date": "2026-12-07T21:53:21+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2129948026362098106",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2129948481016012838"
+      ],
+      "images": {
+        "cover": "images/pattern-recognition/cover.webp",
+        "pages": [
+          "images/pattern-recognition/p01.webp",
+          "images/pattern-recognition/p02.webp",
+          "images/pattern-recognition/p03.webp",
+          "images/pattern-recognition/p04.webp",
+          "images/pattern-recognition/p05.webp",
+          "images/pattern-recognition/p06.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/pattern-recognition/cover.webp",
+        "pages": [
+          "images-en/pattern-recognition/p01.webp",
+          "images-en/pattern-recognition/p02.webp",
+          "images-en/pattern-recognition/p03.webp",
+          "images-en/pattern-recognition/p04.webp",
+          "images-en/pattern-recognition/p05.webp",
+          "images-en/pattern-recognition/p06.webp"
+        ]
+      },
+      "translation": "translations/pattern-recognition.md"
     }
   ]
 }
