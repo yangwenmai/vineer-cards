@@ -1619,6 +1619,53 @@
         ]
       },
       "translation": "translations/quantum-engineering.md"
+    },
+    {
+      "slug": "marketing-tricks",
+      "title_zh": "小营销技巧，效果却很大",
+      "title_en": "Small marketing tricks with a big effect.",
+      "part": null,
+      "series": null,
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "四页讲四个有用的营销心理效应：出丑效应、零价效应、峰终定律、单纯暴露效应。",
+      "summary_en": "Four pages on marketing psychology tricks with a big effect: Pratfall Effect, Zero-Price Effect, Peak-End Rule, and Mere Exposure Effect.",
+      "topics": [
+        "出丑效应（Pratfall Effect）",
+        "零价效应（Zero-Price Effect）",
+        "峰终定律（Peak-End Rule）",
+        "单纯暴露效应（Mere Exposure Effect）"
+      ],
+      "topics_en": [
+        "Pratfall Effect",
+        "Zero-Price Effect",
+        "Peak-End Rule",
+        "Mere Exposure Effect"
+      ],
+      "pages": 4,
+      "original_url": "https://x.com/vineerpasam/status/2130304548120228127",
+      "original_date": "2026-12-08T22:12:38+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2130318277016768614",
+      "mai_reply_urls": [],
+      "images": {
+        "cover": "images/marketing-tricks/cover.webp",
+        "pages": [
+          "images/marketing-tricks/p01.webp",
+          "images/marketing-tricks/p02.webp",
+          "images/marketing-tricks/p03.webp",
+          "images/marketing-tricks/p04.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/marketing-tricks/cover.webp",
+        "pages": [
+          "images-en/marketing-tricks/p01.webp",
+          "images-en/marketing-tricks/p02.webp",
+          "images-en/marketing-tricks/p03.webp",
+          "images-en/marketing-tricks/p04.webp"
+        ]
+      },
+      "translation": "translations/marketing-tricks.md"
     }
   ]
 }
