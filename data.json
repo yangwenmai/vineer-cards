@@ -1562,6 +1562,63 @@
         ]
       },
       "translation": "translations/pattern-recognition.md"
+    },
+    {
+      "slug": "quantum-engineering",
+      "title_zh": "成为量子工程师，你需要知道这些",
+      "title_en": "Quantum engineering is being called the next big thing.",
+      "part": null,
+      "series": null,
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "六页讲成为量子工程师要掌握的基础：向量与矩阵、量子比特、叠加与测量、量子门电路与纠缠、噪声与纠错、工具与学习路线。",
+      "summary_en": "Six pages on what you need to become a quantum engineer: vectors and matrices, the qubit, superposition and measurement, gates circuits and entanglement, noise and error correction, and tools plus a learning track.",
+      "topics": [
+        "向量 + 矩阵（Vectors + Matrices）",
+        "量子比特（The Qubit）",
+        "叠加 + 测量（Superposition + Measurement）",
+        "量子门、电路、纠缠（Gates, Circuits, Entanglement）",
+        "噪声 + 纠错（Noise + Error Correction）",
+        "工具 + 一条路线（Tools + a Track）"
+      ],
+      "topics_en": [
+        "Vectors + Matrices",
+        "The Qubit",
+        "Superposition + Measurement",
+        "Gates, Circuits, Entanglement",
+        "Noise + Error Correction",
+        "Tools + a Track"
+      ],
+      "pages": 6,
+      "original_url": "https://x.com/vineerpasam/status/2130168848011948450",
+      "original_date": "2026-12-08T13:13:24+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2130196107062116835",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2130196674434027619"
+      ],
+      "images": {
+        "cover": "images/quantum-engineering/cover.webp",
+        "pages": [
+          "images/quantum-engineering/p01.webp",
+          "images/quantum-engineering/p02.webp",
+          "images/quantum-engineering/p03.webp",
+          "images/quantum-engineering/p04.webp",
+          "images/quantum-engineering/p05.webp",
+          "images/quantum-engineering/p06.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/quantum-engineering/cover.webp",
+        "pages": [
+          "images-en/quantum-engineering/p01.webp",
+          "images-en/quantum-engineering/p02.webp",
+          "images-en/quantum-engineering/p03.webp",
+          "images-en/quantum-engineering/p04.webp",
+          "images-en/quantum-engineering/p05.webp",
+          "images-en/quantum-engineering/p06.webp"
+        ]
+      },
+      "translation": "translations/quantum-engineering.md"
     }
   ]
 }
