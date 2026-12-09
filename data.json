@@ -1666,6 +1666,53 @@
         ]
       },
       "translation": "translations/marketing-tricks.md"
+    },
+    {
+      "slug": "evals-for-ai-engineers",
+      "title_zh": "在读 Evals for AI Engineers",
+      "title_en": "Reading Evals for AI Engineers.",
+      "part": null,
+      "series": null,
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "第一张是 O'Reilly 书《Evals for AI Engineers》的封面，后面三页是读书笔记：三道鸿沟（你的 AI 应用为什么会失败）、标准漂移（定义「好」）、95% Judge 陷阱（检查那个检查器）。",
+      "summary_en": "The first image is the cover of the O'Reilly book Evals for AI Engineers, followed by three pages of reading notes: The Three Gulfs (Why Your AI App Fails), Criteria Drift (Defining “Good”), and The 95% Judge Trap (Checking the Checker).",
+      "topics": [
+        "书籍封面：Evals for AI Engineers",
+        "三道鸿沟（The Three Gulfs）",
+        "标准漂移（Criteria Drift）",
+        "95% Judge 陷阱（The 95% Judge Trap）"
+      ],
+      "topics_en": [
+        "Book cover: Evals for AI Engineers",
+        "The Three Gulfs",
+        "Criteria Drift",
+        "The 95% Judge Trap"
+      ],
+      "pages": 4,
+      "original_url": "https://x.com/vineerpasam/status/2130496579186598112",
+      "original_date": "2026-12-09T10:55:41+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2130502494371623317",
+      "mai_reply_urls": [],
+      "images": {
+        "cover": "images/evals-for-ai-engineers/cover.webp",
+        "pages": [
+          "images/evals-for-ai-engineers/p01.webp",
+          "images/evals-for-ai-engineers/p02.webp",
+          "images/evals-for-ai-engineers/p03.webp",
+          "images/evals-for-ai-engineers/p04.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/evals-for-ai-engineers/cover.webp",
+        "pages": [
+          "images-en/evals-for-ai-engineers/p01.webp",
+          "images-en/evals-for-ai-engineers/p02.webp",
+          "images-en/evals-for-ai-engineers/p03.webp",
+          "images-en/evals-for-ai-engineers/p04.webp"
+        ]
+      },
+      "translation": "translations/evals-for-ai-engineers.md"
     }
   ]
 }
