@@ -1713,6 +1713,63 @@
         ]
       },
       "translation": "translations/evals-for-ai-engineers.md"
+    },
+    {
+      "slug": "metacognition-learning",
+      "title_zh": "强烈建议学学元认知",
+      "title_en": "I highly recommend learning metacognition",
+      "part": null,
+      "series": null,
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "六页讲元认知里的六个概念。每页先讲概念、核心想法和怎么用，下面配一张示意图：解释深度错觉、流畅性错觉、延迟学习判断、校准、偏见盲点、知识的诅咒。",
+      "summary_en": "Six pages on six metacognition concepts. Each page explains the concept, gives the core idea and how to use it, with a diagram below: Illusion of Explanatory Depth, Fluency Illusion, Delayed Judgment of Learning, Calibration, Bias Blind Spot, and Curse of Knowledge.",
+      "topics": [
+        "Illusion of Explanatory Depth（解释深度错觉）",
+        "Fluency Illusion（流畅性错觉）",
+        "Delayed Judgment of Learning（延迟学习判断）",
+        "Calibration（校准）",
+        "Bias Blind Spot（偏见盲点）",
+        "Curse of Knowledge（知识的诅咒）"
+      ],
+      "topics_en": [
+        "Illusion of Explanatory Depth",
+        "Fluency Illusion",
+        "Delayed Judgment of Learning",
+        "Calibration",
+        "Bias Blind Spot",
+        "Curse of Knowledge"
+      ],
+      "pages": 6,
+      "original_url": "https://x.com/vineerpasam/status/2130582516486795699",
+      "original_date": "2026-12-09T16:37:10+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2130589890777899257",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2130590226968178798"
+      ],
+      "images": {
+        "cover": "images/metacognition-learning/cover.webp",
+        "pages": [
+          "images/metacognition-learning/p01.webp",
+          "images/metacognition-learning/p02.webp",
+          "images/metacognition-learning/p03.webp",
+          "images/metacognition-learning/p04.webp",
+          "images/metacognition-learning/p05.webp",
+          "images/metacognition-learning/p06.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/metacognition-learning/cover.webp",
+        "pages": [
+          "images-en/metacognition-learning/p01.webp",
+          "images-en/metacognition-learning/p02.webp",
+          "images-en/metacognition-learning/p03.webp",
+          "images-en/metacognition-learning/p04.webp",
+          "images-en/metacognition-learning/p05.webp",
+          "images-en/metacognition-learning/p06.webp"
+        ]
+      },
+      "translation": "translations/metacognition-learning.md"
     }
   ]
 }
