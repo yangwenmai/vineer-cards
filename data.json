@@ -1770,6 +1770,53 @@
         ]
       },
       "translation": "translations/metacognition-learning.md"
+    },
+    {
+      "slug": "learn-anything-research",
+      "title_zh": "在读「怎样真正学会任何东西」的研究",
+      "title_en": "Reading the research on how to actually learn anything",
+      "part": null,
+      "series": null,
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "四页讲学习研究里四个好用的方法：考考自己而不是重读，把学习分散到几天里，不同类型的题混着练，每一步都讲给自己听。每页配一张手绘示意图和一条「怎么用」。",
+      "summary_en": "Four pages on four study methods backed by research: test yourself instead of rereading, spread sessions across days, mix different kinds of problems, and explain each step to yourself. Each page has a hand-drawn diagram and a \"use it\" tip.",
+      "topics": [
+        "Test yourself（考考自己，别重读）",
+        "Spread it out（分散着学）",
+        "Mix it up（混着练）",
+        "Explain it to yourself（讲给自己听）"
+      ],
+      "topics_en": [
+        "Test yourself, don't reread",
+        "Spread it out",
+        "Mix it up",
+        "Explain it to yourself"
+      ],
+      "pages": 4,
+      "original_url": "https://x.com/vineerpasam/status/2130928223517327465",
+      "original_date": "2026-12-10T15:30:53+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2130938570970165447",
+      "mai_reply_urls": [],
+      "images": {
+        "cover": "images/learn-anything-research/cover.webp",
+        "pages": [
+          "images/learn-anything-research/p01.webp",
+          "images/learn-anything-research/p02.webp",
+          "images/learn-anything-research/p03.webp",
+          "images/learn-anything-research/p04.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/learn-anything-research/cover.webp",
+        "pages": [
+          "images-en/learn-anything-research/p01.webp",
+          "images-en/learn-anything-research/p02.webp",
+          "images-en/learn-anything-research/p03.webp",
+          "images-en/learn-anything-research/p04.webp"
+        ]
+      },
+      "translation": "translations/learn-anything-research.md"
     }
   ]
 }
