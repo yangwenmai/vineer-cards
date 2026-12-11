@@ -1817,6 +1817,59 @@
         ]
       },
       "translation": "translations/learn-anything-research.md"
+    },
+    {
+      "slug": "uber-vibe-30000-apps",
+      "title_zh": "Uber 员工用 AI agent 搭了 3 万个应用",
+      "title_en": "Uber employees built 30,000 apps with AI agents",
+      "part": null,
+      "series": null,
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "五页讲 Uber 内部平台 Vibe：员工用提示词和截图让 AI agent 搭应用；一个 MCP 服务器接所有工具；上线前无头浏览器自测；应用不握公司钥匙，只传使用者身份；平台自己的改动也由 agent 分拣、实现和测试。",
+      "summary_en": "Five pages on Uber's internal Vibe platform: employees describe an app and an AI agent builds it; one MCP server fronts the tools; a headless browser tests before ship; apps never hold a company key; agents also triage, build and test changes to the platform itself.",
+      "topics": [
+        "Uber 做了什么：Vibe",
+        "一个 MCP 服务器统管全部",
+        "上线前先测一遍",
+        "应用自己不握钥匙",
+        "平台本身也是 agent 在跑"
+      ],
+      "topics_en": [
+        "What Uber built: Vibe",
+        "One MCP server runs it all",
+        "It tests before it ships",
+        "The app never holds a key",
+        "Agents run the platform too"
+      ],
+      "pages": 5,
+      "original_url": "https://x.com/vineerpasam/status/2131243864174604449",
+      "original_date": "2026-12-11T12:25:08+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2131271433229856917",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2131271585780969906"
+      ],
+      "images": {
+        "cover": "images/uber-vibe-30000-apps/cover.webp",
+        "pages": [
+          "images/uber-vibe-30000-apps/p01.webp",
+          "images/uber-vibe-30000-apps/p02.webp",
+          "images/uber-vibe-30000-apps/p03.webp",
+          "images/uber-vibe-30000-apps/p04.webp",
+          "images/uber-vibe-30000-apps/p05.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/uber-vibe-30000-apps/cover.webp",
+        "pages": [
+          "images-en/uber-vibe-30000-apps/p01.webp",
+          "images-en/uber-vibe-30000-apps/p02.webp",
+          "images-en/uber-vibe-30000-apps/p03.webp",
+          "images-en/uber-vibe-30000-apps/p04.webp",
+          "images-en/uber-vibe-30000-apps/p05.webp"
+        ]
+      },
+      "translation": "translations/uber-vibe-30000-apps.md"
     }
   ]
 }
