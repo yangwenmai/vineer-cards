@@ -1870,6 +1870,63 @@
         ]
       },
       "translation": "translations/uber-vibe-30000-apps.md"
+    },
+    {
+      "slug": "ideas-stop-losing-everything",
+      "title_zh": "让你不至于输光一切的那些想法",
+      "title_en": "The ideas that stop you from losing everything",
+      "part": null,
+      "series": null,
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "六页讲让你不至于输光一切的想法。上半页是示意图，下半页讲这个想法是什么、核心想法，以及怎么用：火鸡问题、波动率拖累、肥尾、凯利公式、遍历性、林迪效应。",
+      "summary_en": "Six pages of ideas that stop you from losing everything. The top half is a diagram; the bottom half explains the idea, gives the core idea, and says how to use it: The Turkey Problem, Volatility Drag, Fat Tails, The Kelly Rule, Ergodicity, and The Lindy Effect.",
+      "topics": [
+        "The Turkey Problem（火鸡问题）",
+        "Volatility Drag（波动率拖累）",
+        "Fat Tails（肥尾）",
+        "The Kelly Rule（凯利公式）",
+        "Ergodicity（遍历性）",
+        "The Lindy Effect（林迪效应）"
+      ],
+      "topics_en": [
+        "The Turkey Problem",
+        "Volatility Drag",
+        "Fat Tails",
+        "The Kelly Rule",
+        "Ergodicity",
+        "The Lindy Effect"
+      ],
+      "pages": 6,
+      "original_url": "https://x.com/vineerpasam/status/2131384624354091081",
+      "original_date": "2026-12-11T21:44:28+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2131392130681917731",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2131392603904237992"
+      ],
+      "images": {
+        "cover": "images/ideas-stop-losing-everything/cover.webp",
+        "pages": [
+          "images/ideas-stop-losing-everything/p01.webp",
+          "images/ideas-stop-losing-everything/p02.webp",
+          "images/ideas-stop-losing-everything/p03.webp",
+          "images/ideas-stop-losing-everything/p04.webp",
+          "images/ideas-stop-losing-everything/p05.webp",
+          "images/ideas-stop-losing-everything/p06.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/ideas-stop-losing-everything/cover.webp",
+        "pages": [
+          "images-en/ideas-stop-losing-everything/p01.webp",
+          "images-en/ideas-stop-losing-everything/p02.webp",
+          "images-en/ideas-stop-losing-everything/p03.webp",
+          "images-en/ideas-stop-losing-everything/p04.webp",
+          "images-en/ideas-stop-losing-everything/p05.webp",
+          "images-en/ideas-stop-losing-everything/p06.webp"
+        ]
+      },
+      "translation": "translations/ideas-stop-losing-everything.md"
     }
   ]
 }
