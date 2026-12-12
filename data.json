@@ -1927,6 +1927,63 @@
         ]
       },
       "translation": "translations/ideas-stop-losing-everything.md"
+    },
+    {
+      "slug": "words-stop-leaking-user-data",
+      "title_zh": "阻止 AI 泄露用户数据的那些词",
+      "title_en": "I have been collecting the words that stop AI from leaking your users data",
+      "part": null,
+      "series": null,
+      "category": "AI 工程",
+      "category_en": "AI Engineering",
+      "summary_zh": "六个阻止 AI 泄露用户数据的词，每个一页。上半页对比笨提示和聪明提示，下半页讲这个词是什么、核心想法，以及你在生活里哪里遇到过它。",
+      "summary_en": "Six words that stop AI from leaking your users' data, one page each. The top half contrasts a dumb prompt with a smart one; the bottom half says what the word means, gives the core idea, and points to a place you've already met it.",
+      "topics": [
+        "Row-Level Security（行级安全）",
+        "IDOR（不安全的直接对象引用）",
+        "Secrets in the Frontend（前端里的密钥）",
+        "Mass Assignment（批量赋值）",
+        "Indirect Prompt Injection（间接提示注入）",
+        "Least Privilege（最小权限）"
+      ],
+      "topics_en": [
+        "Row-Level Security",
+        "IDOR",
+        "Secrets in the Frontend",
+        "Mass Assignment",
+        "Indirect Prompt Injection",
+        "Least Privilege"
+      ],
+      "pages": 6,
+      "original_url": "https://x.com/vineerpasam/status/2131670859131888028",
+      "original_date": "2026-12-12T16:41:52+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2131676782621348062",
+      "mai_reply_urls": [
+        "https://x.com/MaiYangAI/status/2131676955850514791"
+      ],
+      "images": {
+        "cover": "images/words-stop-leaking-user-data/cover.webp",
+        "pages": [
+          "images/words-stop-leaking-user-data/p01.webp",
+          "images/words-stop-leaking-user-data/p02.webp",
+          "images/words-stop-leaking-user-data/p03.webp",
+          "images/words-stop-leaking-user-data/p04.webp",
+          "images/words-stop-leaking-user-data/p05.webp",
+          "images/words-stop-leaking-user-data/p06.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/words-stop-leaking-user-data/cover.webp",
+        "pages": [
+          "images-en/words-stop-leaking-user-data/p01.webp",
+          "images-en/words-stop-leaking-user-data/p02.webp",
+          "images-en/words-stop-leaking-user-data/p03.webp",
+          "images-en/words-stop-leaking-user-data/p04.webp",
+          "images-en/words-stop-leaking-user-data/p05.webp",
+          "images-en/words-stop-leaking-user-data/p06.webp"
+        ]
+      },
+      "translation": "translations/words-stop-leaking-user-data.md"
     }
   ]
 }
