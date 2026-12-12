@@ -1984,6 +1984,53 @@
         ]
       },
       "translation": "translations/words-stop-leaking-user-data.md"
+    },
+    {
+      "slug": "mom-test-people-want",
+      "title_zh": "妈妈测试，怎么判断别人是不是真想要你在做的东西",
+      "title_en": "how to tell if people actually want what you're building, when even your friends won't tell you the truth",
+      "part": null,
+      "series": null,
+      "category": "其他",
+      "category_en": "Other",
+      "summary_zh": "四页讲妈妈测试：封面是 Rob Fitzpatrick 的原书，后三页分别讲为什么人人都说好、夸奖为什么是坏数据，以及「你还试过什么」这个问题如何杀掉烂想法。",
+      "summary_en": "Four pages on The Mom Test: a cover of Rob Fitzpatrick's book, then why everyone says yes, why compliments are bad data, and how “what else have you tried?” kills bad ideas.",
+      "topics": [
+        "封面：The Mom Test（妈妈测试）",
+        "妈妈测试（The Mom Test）",
+        "夸奖是坏数据（Compliments Are Bad Data）",
+        "你还试过什么？（What Else Have You Tried?）"
+      ],
+      "topics_en": [
+        "Cover: The Mom Test",
+        "The Mom Test",
+        "Compliments Are Bad Data",
+        "What Else Have You Tried?"
+      ],
+      "pages": 4,
+      "original_url": "https://x.com/vineerpasam/status/2131753303675732422",
+      "original_date": "2026-12-12T22:09:28+08:00",
+      "mai_url": "https://x.com/MaiYangAI/status/2131773012299174105",
+      "mai_reply_urls": [],
+      "images": {
+        "cover": "images/mom-test-people-want/cover.webp",
+        "pages": [
+          "images/mom-test-people-want/p01.webp",
+          "images/mom-test-people-want/p02.webp",
+          "images/mom-test-people-want/p03.webp",
+          "images/mom-test-people-want/p04.webp"
+        ]
+      },
+      "images_en": {
+        "cover": "images-en/mom-test-people-want/cover.webp",
+        "pages": [
+          "images-en/mom-test-people-want/p01.webp",
+          "images-en/mom-test-people-want/p02.webp",
+          "images-en/mom-test-people-want/p03.webp",
+          "images-en/mom-test-people-want/p04.webp"
+        ]
+      },
+      "translation": "translations/mom-test-people-want.md"
     }
   ]
 }
